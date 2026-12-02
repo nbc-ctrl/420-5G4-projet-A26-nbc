@@ -68,7 +68,7 @@ Par exemple, une base relationnelle répond bien à **« commandes passées par 
 >
 > L'IA résume bien les points qui concerne le prompt dans l'article de la [source #1](https://www.ibm.com/think/topics/rag-vector-database). Surtout en mentionnant le fait que la BD vectorielle est plus avantageuse dans un contexte oèu l'information est vaste et dynamique, comme en recherche.
 >
-> En ce qui concerne la [source #2](https://redis.io/blog/vector-database-use-cases/), l'IA n'a pas négligé de mentionné qu'effectivement, les bases de données traditionnelles sont plus utiles pour les cas ouè l'on recherche des valeurs exactes, mais elles deviennent moins pratique lorsque l'on veut chercher par le sens de la données.
+> En ce qui concerne la [source #2](https://redis.io/blog/vector-database-use-cases/), l'IA n'a pas négligé de mentionner qu'effectivement, les bases de données traditionnelles sont plus utiles pour les cas ouè l'on recherche des valeurs exactes, mais elles deviennent moins pratique lorsque l'on veut chercher par le sens de la données.
 >
 > Puis, l'agent résume bien aussi la [source #3](https://www.couchbase.com/blog/vector-database-use-cases-2/). Cette source mentionne un bel exemple qui n'a pas été relevé par l'IA : avec une base de données traditionnel, une requête pour chercher << voiture >>, retournera que des données concernant des voitures, mais pas des automobiles. Avec une base de données vectorielles, on trouvera les données, car le _sens_ de << voiture >> et << automobile >> est extrêment similaire.
 
@@ -100,13 +100,13 @@ En pratique, envisagez une base vectorielle si la recherche par sens apporte un 
 
 > [!NOTE]
 >
-> #### Audit des citations
+> #### Audit des citations (Prompt #3)
 >
-> L'IA mentionne bien les points pertinents qui concerne le prompt dans l'article de la [source #1](https://unstructured.io/insights/vector-embeddings-the-key-to-better-search-relevance). Surtout en mentionnant que les BD vectorielles ne sont pas nécessairement appropriées pour des recherches par mots-clés exacts. C'est-à-dire que
+> L'IA mentionne bien les points pertinents qui concerne le prompt dans l'article de la [source #1](https://unstructured.io/insights/vector-embeddings-the-key-to-better-search-relevance). Surtout en mentionnant que les BD vectorielles ne sont pas nécessairement appropriées pour des recherches par mots-clés exacts. C'est-à-dire qu'il a ses manquements dans cet aspect de recherche pas exactitude, plutôt que par similitude.
 >
-> En ce qui concerne la [source #2](https://redis.io/blog/vector-database-use-cases/), l'IA n'a pas négligé de mentionné qu'effectivement, les bases de données traditionnelles sont plus utiles pour les cas ouè l'on recherche des valeurs exactes, mais elles deviennent moins pratique lorsque l'on veut chercher par le sens de la données.
+> En ce qui concerne la [source #2](https://www.pinecone.io/learn/vector-search-filtering), l'agent a bien relevé de cet article que les BD vectorielles sont utiles pour les recommendations entre autres.
 >
-> Puis, l'agent résume bien aussi la [source #3](https://www.couchbase.com/blog/vector-database-use-cases-2/). Cette source mentionne un bel exemple qui n'a pas été relevé par l'IA : avec une base de données traditionnel, une requête pour chercher << voiture >>, retournera que des données concernant des voitures, mais pas des automobiles. Avec une base de données vectorielles, on trouvera les données, car le _sens_ de << voiture >> et << automobile >> est extrêment similaire.
+> Puis, la [source #3](https://www.elastic.co/search-labs/blog/vector-search-filtering) parle en détail de comment les données peuvent être filtrées dans un contexte de BD vectorielle (tout comme dans la source #2 d'ailleurs). Ce n'est pas abordé dans la réponse, mais par le fait que c'est un processus parfois complexe, cela peut expliquer la recommendation de l'IA d'envisager une base vectorielle que si la recherche par sens apporte un bénéfice mesurable.
 
 {{% /expand %}}
 
