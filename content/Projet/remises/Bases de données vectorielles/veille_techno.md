@@ -135,6 +135,12 @@ Les appels précis dépendent de la base et de la bibliothèque choisies. Si vou
 
 - Source # 1 : <https://docs.oracle.com/en/cloud/paas/autonomous-vector-database/vecdb/upsert-records.html>
 
+> [!NOTE]
+>
+> #### Audit des citations (Prompt #4)
+>
+> L'IA parle bien de l'opération `upsert` qu'aborde la [source #1](https://docs.oracle.com/en/cloud/paas/autonomous-vector-database/vecdb/upsert-records.html). Cependant, l'agent ne mentionne pas que cette opération peut prendre des vecteurs _et_ du texte comme paramètres.
+
 {{% /expand %}}
 
 ### Prompt #5 : Comment fait-on des requêtes auprès de base de données vectorielles ?
