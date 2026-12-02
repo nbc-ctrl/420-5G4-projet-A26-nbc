@@ -9,7 +9,7 @@ weight = 1
 - **Modèle principal et version :** GPT-6 Luna
 - **Mode actif** : Chat > Recherche sur le web
 
-### Prompt #1 : Qu'est-ce que les bases de données vectorielles en général ?
+### Prompt #1 : _Qu'est-ce que les bases de données vectorielles en général ?_
 
 {{% expand title="**Réponse de `duck.ai`**" %}}
 
@@ -27,15 +27,19 @@ En bref : une base classique retrouve souvent des correspondances exactes ou str
 
 - Source # 3 : https://labelbox.com/blog/how-vector-similarity-search-works/
 
-#### Audit des citations
-
-L'IA résume bien les points qui concerne le prompt dans l'article de la source #1. Il mentionne bien que la base de données vectorielles indexe et stocke _également_ les données structurées et les données non structurées. La base de donnée vectorielle ne stocke donc pas que les représentations vectorielles des données, mais elle stocke les données telles que entrées aussi selon la source #1.
-En ce qui concerne la source #2, l'IA n'en diverge pas nécessairement, mais ne mentionne pas le fait que les données sont représentées par des vecteurs _dont chaque caractéristique est représentée par une valeur numérique_. On pourrait donc dire que chaque dimension du vecteur représente une caractéristique de la donnée.
-Puis, l'agent résume bien aussi la source #3, cependant ne mentionne pas le fait que l'indexation se produit après la transformation des données en vecteur. C'est-à-dire que ce sont les vecteurs qui sont indexés.
+> [!NOTE]
+>
+> #### Audit des citations
+>
+> L'IA résume bien les points qui concerne le prompt dans l'article de la [source #1](https://weaviate.io/blog/what-is-a-vector-database). Il mentionne bien que la base de données vectorielles indexe et stocke _également_ les données structurées et les données non structurées. La base de donnée vectorielle ne stocke donc pas que les représentations vectorielles des données, mais elle stocke les données telles que entrées aussi selon la source #1.
+>
+> En ce qui concerne la [source #2](https://www.oracle.com/database/vector-search/), l'IA n'en diverge pas nécessairement, mais ne mentionne pas le fait que les données sont représentées par des vecteurs _dont chaque caractéristique est représentée par une valeur numérique_. On pourrait donc dire que chaque dimension du vecteur représente une caractéristique de la donnée.
+>
+> Puis, l'agent résume bien aussi la [source #3](https://labelbox.com/blog/how-vector-similarity-search-works/), cependant ne mentionne pas le fait que l'indexation se produit après la transformation des données en vecteur. C'est-à-dire que ce sont les vecteurs qui sont indexés.
 
 {{% /expand %}}
 
-### Prompt #2 : En quoi les bases de données vectorielles diffèrent des bases de données relationnelles/traditionnelles en général ?
+### Prompt #2 : _En quoi les bases de données vectorielles diffèrent des bases de données relationnelles/traditionnelles en général ?_
 
 {{% expand title="**Réponse de `duck.ai`**" %}}
 
