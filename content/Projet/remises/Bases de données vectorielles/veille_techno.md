@@ -171,6 +171,16 @@ La requête peut donc associer **similarité vectorielle** et **filtres classiqu
 
 - Source # 3 : <https://www.elastic.co/search-labs/blog/vector-search-filtering>
 
+> [!NOTE]
+>
+> #### Audit des citations (Prompt #5)
+>
+> L'agent résume bien les étapes détaillées dans la [source #1](https://unstructured.io/insights/vector-embeddings-the-key-to-better-search-relevance) en ce qui concerne la recherche dans une base de de données vectorielles. Le découpage des données n'est pas mentionné, car cela concerne la préparation des données pour l'insertion et non les requêtes auprès de la BD.
+>
+> Par ailleurs, l'agent résume bien l'essence de la [source #2](https://www.pinecone.io/learn/vector-search-filtering/) en ce qui concerne les filtres, ils peuvent effectivement être appliquésavant ou pendant la recherche.
+>
+> Cependant, l'agent n'est pas nécessairement précis sur la raison d'utiliser des filtres en BD vectorielles, raison qui est détaillée dans la [source #3](https://www.elastic.co/search-labs/blog/vector-search-filtering). En fait, les filtres sont nécessaires pour que le retour d'une requête fait auprès d'une base de données vectorielles ne soit pas juste toute sorte de contenu en rapport à la requête, mais plutôt du contenu correspondant aux critères pertinents à la requête. Un exemple de filtre de boutique en ligne me vient à l'esprit. Si cet exemple ce revèle pertinent en ce qui concerne les filtres, je le mentionnerai dans les notes de cours afin de vulgariser ce concept.
+
 {{% /expand %}}
 
 ### Prompt #6 : Quand l'IA intervient-il dans cette technologie ?
