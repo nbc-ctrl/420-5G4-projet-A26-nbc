@@ -30,6 +30,8 @@ En bref : une base classique retrouve souvent des correspondances exactes ou str
 #### Audit des citations
 
 L'IA résume bien les points qui concerne le prompt dans l'article de la source #1, par contre il ne mentionne pas que la base de données vectorielles indexe et stocke _également_ les données structurées et les données non structurées. La base de donnée vectorielle ne stocke pas que les représentations vectorielles des données, mais elle stocke les données telles que entrées aussi selon la source #1.
+En ce qui concerne la source #2, l'IA n'en diverge pas nécessairement, mais ne mentionne pas le fait que les données sont représentées par des vecteurs _dont chaque caractéristique est représentée par une valeur numérique_. On pourrait donc dire que chaque dimension du vecteur représente une caractéristique de la donnée.
+Puis, l'agent résume bien aussi la source #3, cependant ne mentionne pas le fait que l'indexation se produit après la transformation des données en vecteur. C'est-à-dire que ce sont les vecteurs qui sont indexés.
 
 {{% /expand %}}
 
