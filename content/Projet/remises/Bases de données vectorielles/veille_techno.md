@@ -200,6 +200,14 @@ Donc, la base vectorielle sert principalement à **stocker et retrouver** les ve
 
 - Source # 2 : <https://ubuntu.com/blog/hybrid-search-and-reranking-a-deeper-look-at-rag>
 
+> [!NOTE]
+>
+> #### Audit des citations (Prompt #6)
+>
+> L'agent a bien raison d'affirmer que dans un système RAG, l'IA intervient _après_ le retour de réponse à la requête fait auprès de la BD selon la [source #1](https://www.ibm.com/think/topics/rag-vector-database) et il a bien raison de dire que c'est une intervention propre au RAG, car ce ne sont pas toutes les bases de données vectorielles qui font partie d'un système RAG qui bonifie effectivement un modèle d'IA génératif selon la source #1.
+>
+> L'agent a également raison d'expliquer que l'IA intervient au embedding, cependant l'IA groupe l'embedding et l'indexation ensemble. Ce n'est pas nécessairement faux, mais selon la [source #2](https://ubuntu.com/blog/hybrid-search-and-reranking-a-deeper-look-at-rag), l'indexation se fait sur les vecteurs, et donc après la transformation des données en vecteurs. L'agent ne néglige pas de mentionner que l'IA intervient aussi pour transformer la question de l’utilisateur en vecteur aussi. C'est très important selon la source #2. Cependant, l'agent ne mentionne pas que le modèle d'embedding qui a été utilisé pour créer les vecteurs dans la BD doit être le même utilisé pour retourner les données en réponse à la question de l'utilisateur, car chaque modèle a sa propre façon d'associer des nombres au sens des données.
+
 {{% /expand %}}
 
 ### Prompt #7 : Quel est le mécanisme derrière le _embedding_ ?
