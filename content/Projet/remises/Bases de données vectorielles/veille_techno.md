@@ -62,6 +62,16 @@ Par exemple, une base relationnelle répond bien à **« commandes passées par 
 
 - Source # 3 : https://www.couchbase.com/blog/vector-database-use-cases-2/
 
+> [!NOTE]
+>
+> #### Audit des citations
+>
+> L'IA résume bien les points qui concerne le prompt dans l'article de la [source #1](https://www.ibm.com/think/topics/rag-vector-database). Surtout en mentionnant le fait que la BD vectorielle est plus avantageuse dans un contexte oèu l'information est vaste et dynamique, comme en recherche.
+>
+> En ce qui concerne la [source #2](https://redis.io/blog/vector-database-use-cases/), l'IA n'a pas négligé de mentionné qu'effectivement, les bases de données traditionnelles sont plus utiles pour les cas ouè l'on recherche des valeurs exactes, mais elles deviennent moins pratique lorsque l'on veut chercher par le sens de la données.
+>
+> Puis, l'agent résume bien aussi la [source #3](https://www.couchbase.com/blog/vector-database-use-cases-2/). Cette source mentionne un bel exemple qui n'a pas été relevé par l'IA : avec une base de données traditionnel, une requête pour chercher << voiture >>, retournera que des données concernant des voitures, mais pas des automobiles. Avec une base de données vectorielles, on trouvera les données, car le _sens_ de << voiture >> et << automobile >> est extrêment similaire.
+
 {{% /expand %}}
 
 ### Prompt #3 : Pourquoi utiliser une base de données vectorielles ? Dans quels contextes ?
