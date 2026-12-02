@@ -11,9 +11,9 @@ weight = 1
 
 ### Prompt #1 : Qu'est-ce que les bases de données vectorielles en général ?
 
-{{% expand title="**Réponse de `duck.ai`**" %}} 
+{{% expand title="**Réponse de `duck.ai`**" %}}
 
-Une **base de données vectorielle** stocke des représentations numériques — des *vecteurs* — associées à des contenus comme des textes, des images ou des sons. Ces vecteurs, appelés **embeddings**, sont produits par un modèle d’IA et encodent certaines caractéristiques ou relations de sens du contenu. <citation src="3,4"></citation>
+Une **base de données vectorielle** stocke des représentations numériques — des _vecteurs_ — associées à des contenus comme des textes, des images ou des sons. Ces vecteurs, appelés **embeddings**, sont produits par un modèle d’IA et encodent certaines caractéristiques ou relations de sens du contenu. <citation src="3,4"></citation>
 
 Quand on lance une recherche, le système transforme la requête en vecteur, puis retrouve les vecteurs les plus proches selon une mesure de similarité. Cela permet, par exemple, de trouver des documents qui parlent d’un sujet même s’ils n’emploient pas les mêmes mots que la question. <citation src="2,3"></citation>
 
@@ -27,6 +27,10 @@ En bref : une base classique retrouve souvent des correspondances exactes ou str
 
 - Source # 3 : https://labelbox.com/blog/how-vector-similarity-search-works/
 
+#### Audit des citations
+
+L'IA résume bien les points qui concerne le prompt dans l'article de la source #1, par contre il ne mentionne pas que la base de données vectorielles indexe et stocke _également_ les données structurées et les données non structurées. La base de donnée vectorielle ne stocke pas que les représentations vectorielles des données, mais elle stocke les données telles que entrées aussi selon la source #1.
+
 {{% /expand %}}
 
 ### Prompt #2 : En quoi les bases de données vectorielles diffèrent des bases de données relationnelles/traditionnelles en général ?
@@ -35,12 +39,12 @@ En bref : une base classique retrouve souvent des correspondances exactes ou str
 
 La différence principale tient à **la façon dont on retrouve les données**.
 
-| Aspect | Base relationnelle (ex. SQL) | Base vectorielle |
-|---|---|---|
-| **Données privilégiées** | Lignes et colonnes structurées : clients, commandes, dates, montants | Vecteurs numériques représentant du texte, des images ou d’autres contenus |
-| **Recherche** | Conditions précises : égalité, intervalle, filtres, jointures | Similarité : éléments dont les vecteurs sont les plus proches d’une requête |
-| **Résultats** | Enregistrements qui satisfont exactement les critères | Résultats classés par proximité, parfois trouvés par une recherche approximative |
-| **Usages typiques** | Transactions, inventaires, comptes, rapports et relations entre entités | Recherche sémantique, recommandations et récupération de contexte pour l’IA |
+| Aspect                   | Base relationnelle (ex. SQL)                                            | Base vectorielle                                                                 |
+| ------------------------ | ----------------------------------------------------------------------- | -------------------------------------------------------------------------------- |
+| **Données privilégiées** | Lignes et colonnes structurées : clients, commandes, dates, montants    | Vecteurs numériques représentant du texte, des images ou d’autres contenus       |
+| **Recherche**            | Conditions précises : égalité, intervalle, filtres, jointures           | Similarité : éléments dont les vecteurs sont les plus proches d’une requête      |
+| **Résultats**            | Enregistrements qui satisfont exactement les critères                   | Résultats classés par proximité, parfois trouvés par une recherche approximative |
+| **Usages typiques**      | Transactions, inventaires, comptes, rapports et relations entre entités | Recherche sémantique, recommandations et récupération de contexte pour l’IA      |
 
 Par exemple, une base relationnelle répond bien à **« commandes passées par ce client en octobre »**. Une base vectorielle aide plutôt à répondre à **« quels documents parlent de modifier un mot de passe ? »**, même si ces documents emploient d’autres termes. <citation src="1,2"></citation>
 
@@ -91,7 +95,7 @@ Le processus typique est le suivant :
 1. **Préparer les données** : nettoyer les documents et, s’ils sont longs, les découper en passages cohérents.
 2. **Créer les embeddings** : envoyer chaque passage à un modèle d’embeddings, qui renvoie une liste de nombres. Le même modèle doit ensuite servir à vectoriser les requêtes de recherche.
 3. **Enregistrer les enregistrements** : transmettre à la base un identifiant stable, le vecteur et les métadonnées utiles — par exemple le titre, la source, la date ou les droits d’accès. Le texte peut être conservé dans les métadonnées ou dans une autre base, liée par l’identifiant.
-4. **Insérer ou mettre à jour** : beaucoup de systèmes proposent une opération appelée *upsert*; elle ajoute un enregistrement ou met à jour celui qui porte déjà le même identifiant. <citation src="1"></citation>
+4. **Insérer ou mettre à jour** : beaucoup de systèmes proposent une opération appelée _upsert_; elle ajoute un enregistrement ou met à jour celui qui porte déjà le même identifiant. <citation src="1"></citation>
 
 Pour un document découpé en passages, chaque passage reçoit généralement son propre identifiant et son propre vecteur. Il faut aussi prévoir comment supprimer ou actualiser les anciens passages lorsque le document source change.
 
@@ -143,7 +147,7 @@ La requête peut donc associer **similarité vectorielle** et **filtres classiqu
 
 L’IA intervient surtout **avant et autour de la base**, pas forcément dans la base elle-même :
 
-1. **À l’indexation**, un modèle d’IA transforme chaque texte, image ou autre contenu en vecteur (*embedding*).
+1. **À l’indexation**, un modèle d’IA transforme chaque texte, image ou autre contenu en vecteur (_embedding_).
 2. **À la recherche**, le même type de modèle transforme la question de l’utilisateur en vecteur. La base compare alors ce vecteur à ceux qu’elle stocke — cette comparaison de proximité est généralement un calcul mathématique, pas une réponse générée par l’IA.
 3. **Facultativement**, un autre modèle peut réordonner les résultats pour mieux faire ressortir les passages pertinents.
 4. **Dans un système RAG**, un modèle génératif peut ensuite lire les passages retrouvés et rédiger une réponse à partir de ceux-ci. <citation src="1,3"></citation>
@@ -185,7 +189,7 @@ Quand une recherche est lancée, la base compare le **vecteur de la requête** a
 
 Avec peu de données, elle peut comparer la requête à **tous** les vecteurs. À grande échelle, elle utilise souvent un index de recherche approximative pour examiner rapidement un sous-ensemble de candidats. Par exemple, HNSW navigue dans un graphe de vecteurs voisins; IVF répartit les vecteurs en groupes et cherche d’abord dans les groupes les plus prometteurs. Ces méthodes accélèrent la recherche, au prix possible de manquer certains voisins très proches. <citation src="3,4"></citation>
 
-Enfin, la base peut appliquer des filtres — comme une catégorie, une date ou un accès autorisé — puis classer les candidats et retourner les *k* meilleurs résultats. En résumé : **représenter la requête en vecteur → repérer des candidats proches → filtrer et classer → renvoyer les contenus associés**.
+Enfin, la base peut appliquer des filtres — comme une catégorie, une date ou un accès autorisé — puis classer les candidats et retourner les _k_ meilleurs résultats. En résumé : **représenter la requête en vecteur → repérer des candidats proches → filtrer et classer → renvoyer les contenus associés**.
 
 - Source # 1 : https://fit.neu.edu.vn/en/post/hnsw-approximate-nearest-neighbor-search-for-vector-databases
 
@@ -204,14 +208,14 @@ Les mathématiques reposent surtout sur **la géométrie des vecteurs**, puis su
 
 2. **Mesurer la proximité entre deux vecteurs**  
    La base compare le vecteur de la question \(\mathbf{q}\) à ceux des documents. Les mesures courantes sont :
-   - **Distance euclidienne** : \(\|\mathbf{q}-\mathbf{x}\|_2\), la distance en ligne droite entre deux points.
+   - **Distance euclidienne** : \(\|\mathbf{q}-\mathbf{x}\|\_2\), la distance en ligne droite entre deux points.
    - **Similarité cosinus** : \(\frac{\mathbf{q}\cdot\mathbf{x}}{\|\mathbf{q}\|\,\|\mathbf{x}\|}\), qui compare surtout leur direction.
    - **Produit scalaire** : \(\mathbf{q}\cdot\mathbf{x}=\sum_i q_i x_i\), qui tient compte de l’alignement et de la longueur des vecteurs. <citation src="1,3"></citation>
 
    La base classe les résultats selon la mesure choisie. Pour une distance, les valeurs les plus petites sont généralement préférées; pour une similarité, ce sont les plus grandes.
 
 3. **Trouver les meilleurs résultats**  
-   Le principe consiste à chercher les \(k\) vecteurs les plus proches — les *k plus proches voisins*. On peut comparer la requête à tous les vecteurs, ou utiliser un index approximatif qui explore moins de candidats pour accélérer la recherche, avec un compromis possible sur la précision. <citation src="1,4"></citation>
+   Le principe consiste à chercher les \(k\) vecteurs les plus proches — les _k plus proches voisins_. On peut comparer la requête à tous les vecteurs, ou utiliser un index approximatif qui explore moins de candidats pour accélérer la recherche, avec un compromis possible sur la précision. <citation src="1,4"></citation>
 
 La qualité du résultat dépend donc de deux choses : **la qualité des embeddings**, qui place les contenus dans cet espace, et **la mesure/index de recherche**, qui détermine quels voisins sont retournés. La proximité mathématique indique une ressemblance selon le modèle; elle ne garantit pas à elle seule que le résultat soit vrai ou pertinent.
 
@@ -222,3 +226,10 @@ La qualité du résultat dépend donc de deux choses : **la qualité des embeddi
 - Source # 3 : https://weaviate.io/blog/distance-metrics-in-vector-search
 
 {{% /expand %}}
+
+Premiers prompts et réponse avec un llm : (précisez le modèle et la version), et discussion.
+Audit des citations : Ouvrez les sources citées par l’IA. Le modèle résume-t-il fidèlement l’article original ou extrapole-t-il des faits ?
+Comparaison méthodologique : En quoi cette synthèse diffère-t-elle d’une recherche manuelle directe (documentation officielle, dépôts GitHub, moteurs classiques) ou de l’avis d’un second modèle ?
+Source pivot : Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
+Le corpus pour les notes de cours : Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
+quelques sources réseaux sociaux / chaine youtube, pas seulement des relais de produits commerciaux que vous pouvez consulter pour suivre les avancements de la technologie. L’état de la communauté est un bon indice sur technologie
