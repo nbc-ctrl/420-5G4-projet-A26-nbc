@@ -253,6 +253,16 @@ Enfin, la base peut appliquer des filtres — comme une catégorie, une date ou 
 
 - Source # 2 : <https://milvus.io/blog/understanding-ivf-vector-index-how-It-works-and-when-to-choose-it-over-hnsw.md>
 
+> [!NOTE]
+>
+> #### Audit des citations (Prompt #8)
+>
+> L'agent a beaucoup résumé le concept de HNSW (Hierarchical Navigable Small World) de la [source #1](https://fit.neu.edu.vn/en/post/hnsw-approximate-nearest-neighbor-search-for-vector-databases) mais l'idée reste cohérente avec la source qui entre beaucoup plus en détail dans le concept.
+>
+> L'agent a également beaucoup résumé le concept de IVF (Inverted File) [source #2](https://milvus.io/blog/understanding-ivf-vector-index-how-It-works-and-when-to-choose-it-over-hnsw.md), mais l'idée reste cohérente avec la source qui entre beaucoup plus en détail dans le concept.
+>
+> L'IVF et le HNSW sont effectivement tous deux des index de recherche approximative qui sont utiles quand la comparaison vecteur par vecteur se révèle inefficace, selon les sources #1 et #2. La source #1 élabore quelque peu sur son efficacité.
+
 {{% /expand %}}
 
 ### Prompt #X : Quels sont les mathématiques derrière cette technologie ?
