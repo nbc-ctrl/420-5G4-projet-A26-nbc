@@ -312,4 +312,4 @@ Source pivot : Avez-vous identifié une ressource de référence (guide officiel
 Le corpus pour les notes de cours : Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
 quelques sources réseaux sociaux / chaine youtube, pas seulement des relais de produits commerciaux que vous pouvez consulter pour suivre les avancements de la technologie. L’état de la communauté est un bon indice sur technologie
 
-syllabus, add filtering and embedding as two different chapteré
+syllabus, add filtering and embedding as two different chapteré, a chapter defining the terms that will come up more often (embedding, filtering, .........)
