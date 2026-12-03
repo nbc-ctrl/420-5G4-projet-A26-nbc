@@ -235,7 +235,7 @@ Une nuance importante : l’embedding ne constitue pas une compréhension humain
 >
 > L'agent a beaucoup résumé les parties pertinente au prompt de la [source #1](https://developers.google.com/machine-learning/crash-course/embeddings), mais le résumé n'est pas erroné selon la source. Les dimensions des vecteurs ne sont effectivement pas toujours aussi claires que des caractéristiques que l'humain aurait choisi lui-même. En fait, généralement, le professionnel qui entraîne une machine, ne choisirait que le nombre de dimension. Habituellement, pour le embedding, la définition des dimensions appartient à la machine, selon les données qui sont entrées. La source #1 est excellente et de grande valeur pédagogique.
 >
-> L'agent a également beaucoup résumé la [source #2](https://ubuntu.com/blog/hybrid-search-and-reranking-a-deeper-look-at-rag), source qui reprend bien l'idée énoncée dans sa réponse. Effectivement, lorsque l'on veut faire du embedding sur un texte, il y a bien le découpage, le calcul par réseau neuronal, la transformation en vecteur et la mesure de la proximité entre les vecteurs. Cette source est aussi une excellente vulgarisation du embedding e prend l'exemple suivant pour illustrer les calculs arithmétiques sur les vecteurs : `roi - homme + femme ≈ reine`.
+> L'agent a également beaucoup résumé la [source #2](https://stackoverflow.blog/2023/11/09/an-intuitive-introduction-to-text-embeddings/), source qui reprend bien l'idée énoncée dans sa réponse. Effectivement, lorsque l'on veut faire du embedding sur un texte, il y a bien le découpage, le calcul par réseau neuronal, la transformation en vecteur et la mesure de la proximité entre les vecteurs. Cette source est aussi une excellente vulgarisation du embedding e prend l'exemple suivant pour illustrer les calculs arithmétiques sur les vecteurs : `roi - homme + femme ≈ reine`.
 
 {{% /expand %}}
 
@@ -265,7 +265,7 @@ Enfin, la base peut appliquer des filtres — comme une catégorie, une date ou 
 
 {{% /expand %}}
 
-### Prompt #X : Quels sont les mathématiques derrière cette technologie ?
+### Prompt #9 : Quels sont les mathématiques derrière cette technologie ?
 
 {{% expand title="**Réponse de `duck.ai`**" %}}
 
@@ -292,6 +292,16 @@ La qualité du résultat dépend donc de deux choses : **la qualité des embeddi
 - Source # 2 : <https://www.pinecone.io/learn/vector-similarity/>
 
 - Source # 3 : <https://weaviate.io/blog/distance-metrics-in-vector-search>
+
+> [!NOTE]
+>
+> #### Audit des citations (Prompt #9)
+>
+> L'agent a mentionné toutes les mesures courantes de distance entre vecteur mentionnées dans la [source #1](https://docs.cloud.google.com/spanner/docs/find-k-nearest-neighbors) mais ne mentionne pas _K plus proches voisins (KNN)_. Peut-être parce que ce n'est pas un calcul mathématique direct sur les vecteurs, c'est un algorithme.
+>
+> La [source #2](https://www.pinecone.io/learn/vector-similarity/) corobore les mesures courantes de distance entre vecteur mentionnées dans la source #1 et confirme les formules que l'agent associé à chacune d'elles.
+>
+> La [source #3](https://weaviate.io/blog/distance-metrics-in-vector-search) présente aussi les mêmes mesures courantes de distance entre vecteur mentionnées dans la source #1 et #2. Elle mentionne aussi une autre mesure : la distance Manhattan qui est la somme des différences entre chaque dimension d'un vecteur.
 
 {{% /expand %}}
 
