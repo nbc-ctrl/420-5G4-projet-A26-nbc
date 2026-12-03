@@ -229,6 +229,14 @@ Une nuance importante : l’embedding ne constitue pas une compréhension humain
 
 - Source # 2 : <https://stackoverflow.blog/2023/11/09/an-intuitive-introduction-to-text-embeddings/>
 
+> [!NOTE]
+>
+> #### Audit des citations (Prompt #7)
+>
+> L'agent a beaucoup résumé les parties pertinente au prompt de la [source #1](https://developers.google.com/machine-learning/crash-course/embeddings), mais le résumé n'est pas erroné selon la source. Les dimensions des vecteurs ne sont effectivement pas toujours aussi claires que des caractéristiques que l'humain aurait choisi lui-même. En fait, généralement, le professionnel qui entraîne une machine, ne choisirait que le nombre de dimension. Habituellement, pour le embedding, la définition des dimensions appartient à la machine, selon les données qui sont entrées. La source #1 est excellente et de grande valeur pédagogique.
+>
+> L'agent a également beaucoup résumé la [source #2](https://ubuntu.com/blog/hybrid-search-and-reranking-a-deeper-look-at-rag), source qui reprend bien l'idée énoncée dans sa réponse. Effectivement, lorsque l'on veut faire du embedding sur un texte, il y a bien le découpage, le calcul par réseau neuronal, la transformation en vecteur et la mesure de la proximité entre les vecteurs. Cette source est aussi une excellente vulgarisation du embedding e prend l'exemple suivant pour illustrer les calculs arithmétiques sur les vecteurs : `roi - homme + femme ≈ reine`.
+
 {{% /expand %}}
 
 ### Prompt #8 : Quel est le mécanisme derrière les recherches effectuées dans la base de données ?
@@ -283,3 +291,5 @@ Comparaison méthodologique : En quoi cette synthèse diffère-t-elle d’une re
 Source pivot : Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
 Le corpus pour les notes de cours : Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
 quelques sources réseaux sociaux / chaine youtube, pas seulement des relais de produits commerciaux que vous pouvez consulter pour suivre les avancements de la technologie. L’état de la communauté est un bon indice sur technologie
+
+syllabus, add filtering and embedding as two different chapteré
