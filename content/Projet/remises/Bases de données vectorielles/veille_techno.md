@@ -31,11 +31,11 @@ En bref : une base classique retrouve souvent des correspondances exactes ou str
 >
 > #### Audit des citations (Prompt #1)
 >
-> L'IA résume bien les points qui concerne le prompt dans l'article de la [source #1](https://weaviate.io/blog/what-is-a-vector-database). Il mentionne bien que la base de données vectorielles indexe et stocke _également_ les données structurées et les données non structurées. La base de donnée vectorielle ne stocke donc pas que les représentations vectorielles des données, mais elle stocke les données telles que entrées aussi selon la source #1.
+> L'IA résume bien les points qui concernent le prompt dans l'article de la [source #1](https://weaviate.io/blog/what-is-a-vector-database). Elle mentionne bien que la base de données vectorielles indexe et stocke _également_ les données structurées et les données non structurées. La base de données vectorielle ne stocke donc pas que les représentations vectorielles des données, mais elle stocke les données telles qu'entrées aussi selon la source #1.
 >
 > En ce qui concerne la [source #2](https://www.oracle.com/database/vector-search/), l'IA n'en diverge pas nécessairement, mais ne mentionne pas le fait que les données sont représentées par des vecteurs _dont chaque caractéristique est représentée par une valeur numérique_. On pourrait donc dire que chaque dimension du vecteur représente une caractéristique de la donnée.
 >
-> Puis, l'agent résume bien aussi la [source #3](https://labelbox.com/blog/how-vector-similarity-search-works/), cependant ne mentionne pas le fait que l'indexation se produit après la transformation des données en vecteur. C'est-à-dire que ce sont les vecteurs qui sont indexés.
+> Puis, l'agent résume bien aussi la [source #3](https://labelbox.com/blog/how-vector-similarity-search-works/), cependant il ne mentionne pas le fait que l'indexation se produit après la transformation des données en vecteur. C'est-à-dire que ce sont les vecteurs qui sont indexés.
 
 {{% /expand %}}
 
@@ -66,11 +66,11 @@ Par exemple, une base relationnelle répond bien à **« commandes passées par 
 >
 > #### Audit des citations (Prompt #2)
 >
-> L'IA résume bien les points qui concerne le prompt dans l'article de la [source #1](https://www.ibm.com/think/topics/rag-vector-database). Surtout en mentionnant le fait que la BD vectorielle est plus avantageuse dans un contexte oèu l'information est vaste et dynamique, comme en recherche.
+> L'IA résume bien les points qui concernent le prompt dans l'article de la [source #1](https://www.ibm.com/think/topics/rag-vector-database). Surtout en mentionnant le fait que la BD vectorielle est plus avantageuse dans un contexte où l'information est vaste et dynamique, comme en recherche.
 >
-> En ce qui concerne la [source #2](https://redis.io/blog/vector-database-use-cases/), l'IA n'a pas négligé de mentionner qu'effectivement, les bases de données traditionnelles sont plus utiles pour les cas ouè l'on recherche des valeurs exactes, mais elles deviennent moins pratique lorsque l'on veut chercher par le sens de la données.
+> En ce qui concerne la [source #2](https://redis.io/blog/vector-database-use-cases/), l'IA n'a pas négligé de mentionner qu'effectivement, les bases de données traditionnelles sont plus utiles pour les cas où l'on recherche des valeurs exactes, mais elles deviennent moins pratiques lorsque l'on veut chercher par le sens de la donnée.
 >
-> Puis, l'agent résume bien aussi la [source #3](https://www.couchbase.com/blog/vector-database-use-cases-2/). Cette source mentionne un bel exemple qui n'a pas été relevé par l'IA : avec une base de données traditionnel, une requête pour chercher << voiture >>, retournera que des données concernant des voitures, mais pas des automobiles. Avec une base de données vectorielles, on trouvera les données, car le _sens_ de << voiture >> et << automobile >> est extrêment similaire.
+> Puis, l'agent résume bien aussi la [source #3](https://www.couchbase.com/blog/vector-database-use-cases-2/). Cette source mentionne un bel exemple qui n'a pas été relevé par l'IA : avec une base de données traditionnelle, une requête pour chercher « voiture » ne retournera que des données concernant des voitures, mais pas des automobiles. Avec une base de données vectorielles, on trouvera les données, car le _sens_ de « voiture » et « automobile » est extrêmement similaire.
 
 {{% /expand %}}
 
@@ -102,11 +102,11 @@ En pratique, envisagez une base vectorielle si la recherche par sens apporte un 
 >
 > #### Audit des citations (Prompt #3)
 >
-> L'IA mentionne bien les points pertinents qui concerne le prompt dans l'article de la [source #1](https://unstructured.io/insights/vector-embeddings-the-key-to-better-search-relevance). Surtout en mentionnant que les BD vectorielles ne sont pas nécessairement appropriées pour des recherches par mots-clés exacts. C'est-à-dire qu'il a ses manquements dans cet aspect de recherche pas exactitude, plutôt que par similitude.
+> L'IA mentionne bien les points pertinents qui concernent le prompt dans l'article de la [source #1](https://unstructured.io/insights/vector-embeddings-the-key-to-better-search-relevance). Surtout en mentionnant que les BD vectorielles ne sont pas nécessairement appropriées pour des recherches par mots-clés exacts. C'est-à-dire qu'elles ont leurs manquements dans cet aspect de recherche par exactitude, plutôt que par similitude.
 >
-> En ce qui concerne la [source #2](https://www.pinecone.io/learn/vector-search-filtering), l'agent a bien relevé de cet article que les BD vectorielles sont utiles pour les recommendations entre autres.
+> En ce qui concerne la [source #2](https://www.pinecone.io/learn/vector-search-filtering), l'agent a bien relevé de cet article que les BD vectorielles sont utiles pour les recommandations entre autres.
 >
-> Puis, la [source #3](https://www.elastic.co/search-labs/blog/vector-search-filtering) parle en détail de comment les données peuvent être filtrées dans un contexte de BD vectorielle (tout comme dans la source #2 d'ailleurs). Ce n'est pas abordé dans la réponse, mais par le fait que c'est un processus parfois complexe, cela peut expliquer la recommendation de l'IA d'envisager une base vectorielle que si la recherche par sens apporte un bénéfice mesurable.
+> Puis, la [source #3](https://www.elastic.co/search-labs/blog/vector-search-filtering) parle en détail de comment les données peuvent être filtrées dans un contexte de BD vectorielle (tout comme dans la source #2 d'ailleurs). Ce n'est pas abordé dans la réponse, mais par le fait que c'est un processus parfois complexe, cela peut expliquer la recommandation de l'IA de n'envisager une base vectorielle que si la recherche par sens apporte un bénéfice mesurable.
 
 {{% /expand %}}
 
@@ -175,11 +175,11 @@ La requête peut donc associer **similarité vectorielle** et **filtres classiqu
 >
 > #### Audit des citations (Prompt #5)
 >
-> L'agent résume bien les étapes détaillées dans la [source #1](https://unstructured.io/insights/vector-embeddings-the-key-to-better-search-relevance) en ce qui concerne la recherche dans une base de de données vectorielles. Le découpage des données n'est pas mentionné, car cela concerne la préparation des données pour l'insertion et non les requêtes auprès de la BD.
+> L'agent résume bien les étapes détaillées dans la [source #1](https://unstructured.io/insights/vector-embeddings-the-key-to-better-search-relevance) en ce qui concerne la recherche dans une base de données vectorielles. Le découpage des données n'est pas mentionné, car cela concerne la préparation des données pour l'insertion et non les requêtes auprès de la BD.
 >
-> Par ailleurs, l'agent résume bien l'essence de la [source #2](https://www.pinecone.io/learn/vector-search-filtering/) en ce qui concerne les filtres, ils peuvent effectivement être appliquésavant ou pendant la recherche.
+> Par ailleurs, l'agent résume bien l'essence de la [source #2](https://www.pinecone.io/learn/vector-search-filtering/) en ce qui concerne les filtres : ils peuvent effectivement être appliqués avant ou pendant la recherche.
 >
-> Cependant, l'agent n'est pas nécessairement précis sur la raison d'utiliser des filtres en BD vectorielles, raison qui est détaillée dans la [source #3](https://www.elastic.co/search-labs/blog/vector-search-filtering). En fait, les filtres sont nécessaires pour que le retour d'une requête fait auprès d'une base de données vectorielles ne soit pas juste toute sorte de contenu en rapport à la requête, mais plutôt du contenu correspondant aux critères pertinents à la requête. Un exemple de filtre de boutique en ligne me vient à l'esprit. Si cet exemple ce revèle pertinent en ce qui concerne les filtres, je le mentionnerai dans les notes de cours afin de vulgariser ce concept.
+> Cependant, l'agent n'est pas nécessairement précis sur la raison d'utiliser des filtres en BD vectorielles, raison qui est détaillée dans la [source #3](https://www.elastic.co/search-labs/blog/vector-search-filtering). En fait, les filtres sont nécessaires pour que le retour d'une requête faite auprès d'une base de données vectorielles ne soit pas juste toutes sortes de contenus en rapport avec la requête, mais plutôt du contenu correspondant aux critères pertinents de la requête. Un exemple de filtre de boutique en ligne me vient à l'esprit. Si cet exemple se révèle pertinent en ce qui concerne les filtres, je le mentionnerai dans les notes de cours afin de vulgariser ce concept.
 
 {{% /expand %}}
 
@@ -204,9 +204,9 @@ Donc, la base vectorielle sert principalement à **stocker et retrouver** les ve
 >
 > #### Audit des citations (Prompt #6)
 >
-> L'agent a bien raison d'affirmer que dans un système RAG, l'IA intervient _après_ le retour de réponse à la requête fait auprès de la BD selon la [source #1](https://www.ibm.com/think/topics/rag-vector-database) et il a bien raison de dire que c'est une intervention propre au RAG, car ce ne sont pas toutes les bases de données vectorielles qui font partie d'un système RAG qui bonifie effectivement un modèle d'IA génératif selon la source #1.
+> L'agent a bien raison d'affirmer que dans un système RAG, l'IA intervient _après_ le retour de réponse à la requête faite auprès de la BD selon la [source #1](https://www.ibm.com/think/topics/rag-vector-database) et il a bien raison de dire que c'est une intervention propre au RAG, car ce ne sont pas toutes les bases de données vectorielles qui font partie d'un système RAG qui bonifie effectivement un modèle d'IA génératif selon la source #1.
 >
-> L'agent a également raison d'expliquer que l'IA intervient au embedding, cependant l'IA groupe l'embedding et l'indexation ensemble. Ce n'est pas nécessairement faux, mais selon la [source #2](https://ubuntu.com/blog/hybrid-search-and-reranking-a-deeper-look-at-rag), l'indexation se fait sur les vecteurs, et donc après la transformation des données en vecteurs. L'agent ne néglige pas de mentionner que l'IA intervient aussi pour transformer la question de l’utilisateur en vecteur aussi. C'est très important selon la source #2. Cependant, l'agent ne mentionne pas que le modèle d'embedding qui a été utilisé pour créer les vecteurs dans la BD doit être le même utilisé pour retourner les données en réponse à la question de l'utilisateur, car chaque modèle a sa propre façon d'associer des nombres au sens des données.
+> L'agent a également raison d'expliquer que l'IA intervient à l'étape de l'embedding, cependant il groupe l'embedding et l'indexation ensemble. Ce n'est pas nécessairement faux, mais selon la [source #2](https://ubuntu.com/blog/hybrid-search-and-reranking-a-deeper-look-at-rag), l'indexation se fait sur les vecteurs, et donc après la transformation des données en vecteurs. L'agent ne néglige pas de mentionner que l'IA intervient aussi pour transformer également la question de l’utilisateur en vecteur. C'est très important selon la source #2. Cependant, l'agent ne mentionne pas que le modèle d'embedding qui a été utilisé pour créer les vecteurs dans la BD doit être le même utilisé pour retourner les données en réponse à la question de l'utilisateur, car chaque modèle a sa propre façon d'associer des nombres au sens des données.
 
 {{% /expand %}}
 
@@ -233,9 +233,9 @@ Une nuance importante : l’embedding ne constitue pas une compréhension humain
 >
 > #### Audit des citations (Prompt #7)
 >
-> L'agent a beaucoup résumé les parties pertinente au prompt de la [source #1](https://developers.google.com/machine-learning/crash-course/embeddings), mais le résumé n'est pas erroné selon la source. Les dimensions des vecteurs ne sont effectivement pas toujours aussi claires que des caractéristiques que l'humain aurait choisi lui-même. En fait, généralement, le professionnel qui entraîne une machine, ne choisirait que le nombre de dimension. Habituellement, pour le embedding, la définition des dimensions appartient à la machine, selon les données qui sont entrées. La source #1 est excellente et de grande valeur pédagogique.
+> L'agent a beaucoup résumé les parties pertinentes du prompt de la [source #1](https://developers.google.com/machine-learning/crash-course/embeddings), mais le résumé n'est pas erroné selon la source. Les dimensions des vecteurs ne sont effectivement pas toujours aussi claires que des caractéristiques que l'humain aurait choisies lui-même. En fait, généralement, le professionnel qui entraîne une machine ne choisirait que le nombre de dimensions. Habituellement, pour l'embedding, la définition des dimensions appartient à la machine, selon les données qui sont entrées. La source #1 est excellente et de grande valeur pédagogique.
 >
-> L'agent a également beaucoup résumé la [source #2](https://stackoverflow.blog/2023/11/09/an-intuitive-introduction-to-text-embeddings/), source qui reprend bien l'idée énoncée dans sa réponse. Effectivement, lorsque l'on veut faire du embedding sur un texte, il y a bien le découpage, le calcul par réseau neuronal, la transformation en vecteur et la mesure de la proximité entre les vecteurs. Cette source est aussi une excellente vulgarisation du embedding e prend l'exemple suivant pour illustrer les calculs arithmétiques sur les vecteurs : `roi - homme + femme ≈ reine`.
+> L'agent a également beaucoup résumé la [source #2](https://stackoverflow.blog/2023/11/09/an-intuitive-introduction-to-text-embeddings/), source qui reprend bien l'idée énoncée dans sa réponse. Effectivement, lorsque l'on veut faire de l'embedding sur un texte, il y a bien le découpage, le calcul par réseau neuronal, la transformation en vecteur et la mesure de la proximité entre les vecteurs. Cette source est aussi une excellente vulgarisation de l'embedding et prend l'exemple suivant pour illustrer les calculs arithmétiques sur les vecteurs : `roi - homme + femme ≈ reine`.
 
 {{% /expand %}}
 
@@ -257,9 +257,9 @@ Enfin, la base peut appliquer des filtres — comme une catégorie, une date ou 
 >
 > #### Audit des citations (Prompt #8)
 >
-> L'agent a beaucoup résumé le concept de HNSW (Hierarchical Navigable Small World) de la [source #1](https://fit.neu.edu.vn/en/post/hnsw-approximate-nearest-neighbor-search-for-vector-databases) mais l'idée reste cohérente avec la source qui entre beaucoup plus en détail dans le concept.
+> L'agent a beaucoup résumé le concept de HNSW (Hierarchical Navigable Small World) de la [source #1](https://fit.neu.edu.vn/en/post/hnsw-approximate-nearest-neighbor-search-for-vector-databases), mais l'idée reste cohérente avec la source qui entre beaucoup plus en détail dans le concept.
 >
-> L'agent a également beaucoup résumé le concept de IVF (Inverted File) [source #2](https://milvus.io/blog/understanding-ivf-vector-index-how-It-works-and-when-to-choose-it-over-hnsw.md), mais l'idée reste cohérente avec la source qui entre beaucoup plus en détail dans le concept.
+> L'agent a également beaucoup résumé le concept d'IVF (Inverted File) de la [source #2](https://milvus.io/blog/understanding-ivf-vector-index-how-It-works-and-when-to-choose-it-over-hnsw.md), mais l'idée reste cohérente avec la source qui entre beaucoup plus en détail dans le concept.
 >
 > L'IVF et le HNSW sont effectivement tous deux des index de recherche approximative qui sont utiles quand la comparaison vecteur par vecteur se révèle inefficace, selon les sources #1 et #2. La source #1 élabore quelque peu sur son efficacité.
 
@@ -297,11 +297,11 @@ La qualité du résultat dépend donc de deux choses : **la qualité des embeddi
 >
 > #### Audit des citations (Prompt #9)
 >
-> L'agent a mentionné toutes les mesures courantes de distance entre vecteur mentionnées dans la [source #1](https://docs.cloud.google.com/spanner/docs/find-k-nearest-neighbors) mais ne mentionne pas _K plus proches voisins (KNN)_. Peut-être parce que ce n'est pas un calcul mathématique direct sur les vecteurs, c'est un algorithme.
+> L'agent a mentionné toutes les mesures courantes de distance entre vecteurs mentionnées dans la [source #1](https://docs.cloud.google.com/spanner/docs/find-k-nearest-neighbors) mais ne mentionne pas _K plus proches voisins (KNN)_. Peut-être parce que ce n'est pas un calcul mathématique direct sur les vecteurs, c'est un algorithme.
 >
-> La [source #2](https://www.pinecone.io/learn/vector-similarity/) corobore les mesures courantes de distance entre vecteur mentionnées dans la source #1 et confirme les formules que l'agent associé à chacune d'elles.
+> La [source #2](https://www.pinecone.io/learn/vector-similarity/) corrobore les mesures courantes de distance entre vecteurs mentionnées dans la source #1 et confirme les formules que l'agent associe à chacune d'elles.
 >
-> La [source #3](https://weaviate.io/blog/distance-metrics-in-vector-search) présente aussi les mêmes mesures courantes de distance entre vecteur mentionnées dans la source #1 et #2. Elle mentionne aussi une autre mesure : la distance Manhattan qui est la somme des différences entre chaque dimension d'un vecteur.
+> La [source #3](https://weaviate.io/blog/distance-metrics-in-vector-search) présente aussi les mêmes mesures courantes de distance entre vecteurs mentionnées dans les sources #1 et #2. Elle mentionne aussi une autre mesure : la distance de Manhattan qui est la somme des différences entre chaque dimension d'un vecteur.
 
 {{% /expand %}}
 
