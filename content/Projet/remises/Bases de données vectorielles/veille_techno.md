@@ -317,9 +317,9 @@ En somme, la recherche par requête n'est pas du tout mauvaise, et se révèle e
 
 ## Source pivot
 
-Il y a un site qui a été repris plus de fois que les autres dans les réponses de l'agent IA. C'est [pinecone.io](https://www.pinecone.io/learn/), qui a été repris pour les questions en rapport avec le filtrage et la similarité entre vecteurs. Cependant, l'agent a utilisé plusieurs sources pour former l'essemble de ses requête.
+Il y a un site qui a été repris plus de fois que les autres dans les réponses de l'agent IA : c'est [pinecone.io](https://www.pinecone.io/learn/), qui a été cité pour les questions en rapport avec le filtrage et la similarité entre vecteurs. Cependant, l'agent a utilisé plusieurs sources pour former l'ensemble de ses requêtes.
 
-Par contre, l'IA a du reprendre assez souvent le concept des bases de données vectorielles en répondant à mes questions. Et la source qui correspond le plus à toutes ces fois ouè l'agent à souvent du reprendre le concept est l'article de [Weaviate](https://weaviate.io/blog/what-is-a-vector-database). C'est un article très complet car il aborde plusieurs des principes abordés dans tous les prompts, c'est-à-dire le embedding, la recherche, la mesure de distance entre vecteurs, RAG, l'indexation, les cas d'utilisation, etc.
+Par contre, l'IA a dû reprendre assez souvent le concept général des bases de données vectorielles en répondant à mes questions. La source qui correspond le mieux à toutes ces synthèses est l'article de fond de [Weaviate](https://weaviate.io/blog/what-is-a-vector-database). C'est un document de référence très complet, car il couvre en détail la majorité des principes abordés dans tous mes prompts, c'est-à-dire l'embedding, la recherche sémantique, la mesure de distance entre vecteurs, le RAG, l'indexation, les cas d'utilisation, etc.
 
 -
 
