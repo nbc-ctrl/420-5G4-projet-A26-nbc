@@ -78,22 +78,33 @@ Utiliser l'[article de Vivek Alhat sur dev.to](https://dev.to/vivekalhat/buildin
 # Idées de sujet à explorer dans les notes de cours
 
 - Insertion de biais dans le embedding ?
-- Comparaison des BD traditionnelles vs BD vectorielles (**_problèmes_** résolus).
+- Comparaison des BD traditionnelles vs BD vectorielles (**_problèmes_** résolus : Quand faut-il utiliser les bases de données vectorielles (quand est-ce nécessaire et quand est-ce superflus) ?).
 - Depuis quand existe les bases de données vectorielles ?
 - Explication des calculs sur les vecteurs effectués lors de la recherche.
 - Explication du processus :
   - Insertion des données dans la BD
+  - filtering
+  - indexation
   - Embedding
   - Recherche
   - Retour des données
-- Quand faut-il utiliser les bases de données vectorielles (quand est-ce nécessaire et quand est-ce superflus) ?
 
-Par ailleur
-Premiers prompts et réponse avec un llm : (précisez le modèle et la version), et discussion.
-Audit des citations : Ouvrez les sources citées par l’IA. Le modèle résume-t-il fidèlement l’article original ou extrapole-t-il des faits ?
-Comparaison méthodologique : En quoi cette synthèse diffère-t-elle d’une recherche manuelle directe (documentation officielle, dépôts GitHub, moteurs classiques) ou de l’avis d’un second modèle ?
-Source pivot : Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
-Le corpus pour les notes de cours : Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
-quelques sources réseaux sociaux / chaine youtube, pas seulement des relais de produits commerciaux que vous pouvez consulter pour suivre les avancements de la technologie. L’état de la communauté est un bon indice sur technologie
+## Chapitres des notes de cours
 
-syllabus, add filtering and embedding as two different chapteré, a chapter defining the terms that will come up more often (embedding, filtering, .........)
+- Chapitre 1 : Introduction sommaire des bases de données vectorielles (Ne pas rentrer dans les détails dans ce chapitre)
+  - Chapitre 1.1 : Rappeler brièvement ce qu'est un vecteur
+  - Chapitre 1.2 : Liste de définitions _**sans rentrer dans les détails**_ des mots qui seront souvent utilisés (embedding, base de données, RAG)
+- Chapitre 2 : Bases de données traditionnelles vs bases de données vectorielles
+  - Chapitre 2.1 : Quand utiliser les bases de données vectorielles vs les bases de données traditionnelles (**cas pertinents**, pourquoi utiliser l'un plutôt que l'autre, quand est-ce de l'_overkill_)
+  - Chapitre 2.2 : Combinaison des 2 types de bases de données (dans quels contextes)
+- Chapitre 3 : Les étapes dans une base de données vectorielles (C'est ici qu'on rentre dans les détails)
+  - Chapitre 3.1 : Présentation sommaire de étapes
+  - Chapitre 3.2 : Préparation des données
+  - Chapitre 3.3 : Filtering
+  - Chapitre 3.4 : Embedding
+  - Chapitre 3.5 : Stockage dans la base de données
+  - Chapitre 3.5 : Recherche (+ calculs et embedding)
+    - Chapitre 3.5.1 : Calculs - Produit scalaire
+    - Chapitre 3.5.2 : Calculs - Similarité cosinus
+    - Chapitre 3.5.3 : Calculs - Distance euclidienne
+ - Sources/Bibliographie
