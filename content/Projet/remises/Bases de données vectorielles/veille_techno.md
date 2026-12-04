@@ -313,9 +313,13 @@ Une recherche manuelle directe peut prendre plus de temps, car il y a plus d'ét
 
 En faisant l'audit des sources, l'on remarque aussi que l'agent simplifie et résume beaucoup les informations qu'il trouve sur Internet. Cela peut être pratique lorsqu'on ne veut que rapidement une réponse sur un concept, pour taire sa curiosité ou bien avoir une idée globale, cependant cela ne suffit pas pour _maîtriser_ un sujet. En effet, c'est l'agent qui décide de ce qu'il ne mentionnera pas dans sa synthèse. C'est vrai que cela permet d'obtenir une synthèse très facile à comprendre, cependant l'agent néglige souvent de mentionner des détails qui sont pertinents à notre recherche, comme j'ai pu l'observer lors de l'audit des sources. Certaines illustrations, certains exemples et certains concepts peuvent être sautés, sans que nous ayons le choix de décider s'ils nous sont pertinents. Alors que lorsque l'on parcourt une source pour chercher une réponse à notre question, nous avons le contrôle sur ce dont nous tiendrons compte ou pas, ce qui permet d'éviter de négliger des idées qui étaient peut-être clés à notre recherche sur le sujet.
 
-En somme, la recherche par requête n'est pas du tout mauvaise, et se révèle extrêmement efficace. Toutefois, il est impératif de faire un travail approfondi pour valider les sources auxquelles les réponses de l'agent nous réfèrent. C'est ainsi que l'on profitera _également_ des bienfaits de la recherche manuelle, ces bienfaits étant d'obtenir une compréhension plus vaste du sujet que l'on étudie. En fait, l'IA est un excellent outil pour démarrer la recherche, mais elle ne peut pas remplacer la réflexion dont nous avons besoin pour comprendre, d'où l'importance de combiner la recherche manuelle avec la recherche par requête auprès d'un agent IA.
+En somme, la recherche par requête n'est pas du tout mauvaise, et se révèle extrêmement efficace. Toutefois, il est impératif de faire un travail approfondi pour valider les sources auxquelles les réponses de l'agent nous réfèrent. C'est ainsi que l'on profitera _également_ des bienfaits de la recherche manuelle, ces bienfaits étant, entre autres, d'obtenir une compréhension plus vaste du sujet que l'on étudie ainsi qu'un maîtrise plus ferme. En fait, l'IA est un excellent outil pour démarrer la recherche, mais elle ne peut pas remplacer la réflexion dont nous avons besoin pour comprendre, d'où l'importance de combiner la recherche manuelle avec la recherche par requête auprès d'un agent IA.
 
-## Comparaison méthodologique
+## Source pivot
+
+Il y a un site qui a été repris plus de fois que les autres dans les réponses de l'agent IA. C'est [pinecone.io](https://www.pinecone.io/learn/), qui a été repris pour les questions en rapport avec le filtrage et la similarité entre vecteurs. Cependant, l'agent a utilisé plusieurs sources pour former l'essemble de ses requête, ainsi je ne peux désigner une seule source particulière centrale aux réponses de l'agent.
+
+-
 
 Par ailleur
 Premiers prompts et réponse avec un llm : (précisez le modèle et la version), et discussion.
