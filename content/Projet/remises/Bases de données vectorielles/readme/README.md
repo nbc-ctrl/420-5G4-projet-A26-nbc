@@ -54,7 +54,7 @@ Utiliser l'[article de Vivek Alhat sur dev.to](https://dev.to/vivekalhat/buildin
 - Créer la méthode de similarité cosinus de nos données dans la classe Pixie
 - Créer la méthode de recherche dans la classe Pixie
 - Utiliser la classe créée pour faire des requêtes auprès de notre liste de documents (qui seront fournis)
-> Si cela ne suffit pas :
+> Si cela ne suffit pas *OU SINON UTILISER CECI POUR LA VISUALISATION**:
 > Avant de faire la base de données vectorielles, simuler  ~avec des maths simples~ la logique avec python ce que l'IA fait avec la liste de données. Sera labo de type _créer son propre code (en partie)_ :
 > **Avec Jupyter Notebook (fichier créé par l'élève)**
 > - `TEXT` : préparer une liste de mots de thèmes commun (ex: rouge, vert, magenta, turquoise, maron, pourpre, mauve, etc.)
@@ -107,4 +107,5 @@ Utiliser l'[article de Vivek Alhat sur dev.to](https://dev.to/vivekalhat/buildin
     - Chapitre 3.5.1 : Calculs - Produit scalaire
     - Chapitre 3.5.2 : Calculs - Similarité cosinus
     - Chapitre 3.5.3 : Calculs - Distance euclidienne
+  - Chapitre 4 : Est-il possible d'introduire des biais lors du embedding ?
  - Sources/Bibliographie
