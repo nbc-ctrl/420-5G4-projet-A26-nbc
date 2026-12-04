@@ -330,12 +330,9 @@ Par contre, l'IA a dû reprendre assez souvent le concept général des bases de
 - [**Milvus — Understanding IVF Vector Index: How It Works and When to Choose It Over HNSW**](https://milvus.io) : Explications concrètes et illustrées de l'indexation ainsi qu'une comparaison intéressante entre HNSW et IVF qui sera à aborder dans les notes de cours. Cet article sera la source principale pour l'indexation.
 - [**Weaviate — What Is a Vector Database? Similarity Search & Semantic Search for AI**](https://weaviate.io/blog/what-is-a-vector-database) : Retenue comme guide (source pivot) pour structurer l'ensemble du cours et pour introduire le sujet, puisqu'elle aborde l'ensemble des notions qui seront détaillées dans les notes en rapport avec les BD vectorielles.
 
-Par ailleur
-Premiers prompts et réponse avec un llm : (précisez le modèle et la version), et discussion.
-Audit des citations : Ouvrez les sources citées par l’IA. Le modèle résume-t-il fidèlement l’article original ou extrapole-t-il des faits ?
-Comparaison méthodologique : En quoi cette synthèse diffère-t-elle d’une recherche manuelle directe (documentation officielle, dépôts GitHub, moteurs classiques) ou de l’avis d’un second modèle ?
-Source pivot : Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
-Le corpus pour les notes de cours : Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
-quelques sources réseaux sociaux / chaine youtube, pas seulement des relais de produits commerciaux que vous pouvez consulter pour suivre les avancements de la technologie. L’état de la communauté est un bon indice sur technologie
+## Sources des communautés BD vectorielles
 
-syllabus, add filtering and embedding as two different chapteré, a chapter defining the terms that will come up more often (embedding, filtering, .........)
+- [**Reddit : r/vectordatabase**](https://www.reddit.com/r/vectordatabase/) : Toutes discussions en lien avec les bases de données vectorielles.
+- [**pinecone.io : Forums**](https://community.pinecone.io/) : Surtout utilisé pour discuter de problèmes techniques en BD vectorielles (en migration vers Discord).
+- [**YouTube | Data Science Dojo : Liste de lecture**](https://www.youtube.com/playlist?list=PL8eNk_zTBST-V2MnYQED-Jd93ZPCb0Wrl) : Série de vidéos pédagogiques sur le sujet des BD vectorielles.
+- [**YouTube | Weaviate : Chaîne**](https://www.youtube.com/@Weaviate) : Podcasts et capsules vidéos. Concerne les actualités comme des explications de concepts.
