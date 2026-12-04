@@ -13,14 +13,29 @@ L'on peut définir les bases de données vectorielles, en termes simplistes, com
 
 En représentant les données par des vecteurs, on facilite la recherche _par similarité_ dans la base de données. C'est-à-dire que l'on peut trouver des valeurs dans notre base de données qui _ressemblent_  à notre requête sans exactement y correspondre. Comment? Eh bien, il faut comprendre que la requête est aussi transformée en vecteur. Ainsi, par des calculs de mesure de distances sur les vecteurs, l'on peut trouver les vecteurs les plus proches du vecteur de notre requête. Par conséquent, l'on trouve les données dont la _signification_ est similaire à notre requête.
 
-#### RAPPEL : Qu'est-ce qu'un vecteur ?
+https://www.forbes.com/sites/adrianbridgwater/2023/05/19/the-rise-of-vector-databases/
+https://67ailab.com/posts/vector-databases-explained-history-implementation-agentic-ai/
+https://weaviate.io/blog/what-is-a-vector-database
 
-/*courte explication, illuster un vecteur dans un graph (2d, 3d), parler des dimensions, montrer un exemple de vecteur en pyhton. C'est tout!!*/
+#### RAPPEL : Qu'est-ce qu'un vecteur ?
 
 Pour pouvoir bien comprendre les bases de données vectorielles, il est impératif de bien saisir ce qu'est un vecteur.
 
 > [!TIP] Un vecteur
->  Point ayant un sens et une direction selon au moins deux
+>  Grandeur orientée caractérisée par sa _**norme**_ (longueur), son _**orientation**_ (direction) ainsi que son _**sens**_ (où est la pointe de la flèche du vecteur).
+
+| Vecteur 2D | Vecteur 3D
+|-----|---------------
+| ![alt text](visualiser-vecteur-2d.png "Vecteur de deux dimensions") | !["vecteur 3D"](visualiser-vecteur-3d.png "Vecteur de trois dimensions")
+
+Sachez bien ceci : un vecteur peut avoir **beaucoup plus** de 3 dimensions. Lorsque l'on code un vecteur, on peut le représenter par un tableau dont chaque case représente la valeur numérique de chacune des axes du vecteur. On appelle ces valeurs numériques les **composantes** du vecteur. C'est avec les composantes des vecteurs que nous représenterons les vecteurs dans le cadre de ces notes de cours.
+
+```python
+vecteurA = [2, 3] # [valeur axe X, valeur axe Y]
+vecteurV = [2, 4, 3] # [valeur axe X, valeur axe Y, valeur axe Z]
+```
+
+https://ena.etsmtl.ca/pluginfile.php/2003890/mod_resource/content/0/Chapitre%201%20-%20Vecteurs.pdf
 
 #### Les définitions
 

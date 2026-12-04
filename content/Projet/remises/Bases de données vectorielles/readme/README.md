@@ -109,3 +109,6 @@ Utiliser l'[article de Vivek Alhat sur dev.to](https://dev.to/vivekalhat/buildin
     - Chapitre 3.5.3 : Calculs - Distance euclidienne
   - Chapitre 4 : Est-il possible d'introduire des biais lors du embedding ?
  - Sources/Bibliographie
+
+
+https://hugoblox.com/docs/guide/writing/text-formatting
