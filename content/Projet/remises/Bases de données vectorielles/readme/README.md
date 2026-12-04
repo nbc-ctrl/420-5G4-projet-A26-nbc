@@ -47,11 +47,12 @@ Vous aurez un serveur web de test disponible à l'adresse http://127.0.0.1:1313/
 # Idée générale du laboratoire
 
 Avec Jupiter Notebook (au autre, à déterminer plus tard), faire une petite base de données vectorielles, et créer une liste de données (images, sons, phrases), convertir les données en vecteurs, visualiser les vecteurs (observer les dimensions, et les voirs dans un graphique), et insérer les vecteurs dans la base de données, puis faire une recherche dans la liste de données par mots clés et ensuite faire une recherche dans la base de données vectorielles par recherche vectorielle.
- > Si cela ne suffit pas :
- Avant de faire la base de données vectorielles, simuler avec des maths simples avec python ce que l'IA fait avec la liste de données.
 
-  > Et si cela ne suffit pas :
- Faire un exercice de préparation de données avant insertion dans la BD.
+> Si cela ne suffit pas :
+> Avant de faire la base de données vectorielles, simuler avec des maths simples avec python ce que l'IA fait avec la liste de données.
+
+> Et si cela ne suffit pas :
+> Faire un exercice de préparation de données avant insertion dans la BD.
 
 # Idées de sujet à explorer dans les notes de cours
 
@@ -60,8 +61,18 @@ Avec Jupiter Notebook (au autre, à déterminer plus tard), faire une petite bas
 - Depuis quand existe les bases de données vectorielles ?
 - Explication des calculs sur les vecteurs effectués lors de la recherche.
 - Explication du processus :
-    - Insertion des données dans la BD
-    - Embedding
-    - Recherche
-    - Retour des données
+  - Insertion des données dans la BD
+  - Embedding
+  - Recherche
+  - Retour des données
 - Quand faut-il utiliser les bases de données vectorielles (quand est-ce nécessaire et quand est-ce superflus) ?
+
+Par ailleur
+Premiers prompts et réponse avec un llm : (précisez le modèle et la version), et discussion.
+Audit des citations : Ouvrez les sources citées par l’IA. Le modèle résume-t-il fidèlement l’article original ou extrapole-t-il des faits ?
+Comparaison méthodologique : En quoi cette synthèse diffère-t-elle d’une recherche manuelle directe (documentation officielle, dépôts GitHub, moteurs classiques) ou de l’avis d’un second modèle ?
+Source pivot : Avez-vous identifié une ressource de référence (guide officiel, spécification, article de fond, venant du llm ou d’un moteur de recherche) qui reprend la synthèse de l’IA en détail ?
+Le corpus pour les notes de cours : Les sources primaires retenues (documentations, standards, billets d’ingénierie) et les raisons de votre choix.
+quelques sources réseaux sociaux / chaine youtube, pas seulement des relais de produits commerciaux que vous pouvez consulter pour suivre les avancements de la technologie. L’état de la communauté est un bon indice sur technologie
+
+syllabus, add filtering and embedding as two different chapteré, a chapter defining the terms that will come up more often (embedding, filtering, .........)
