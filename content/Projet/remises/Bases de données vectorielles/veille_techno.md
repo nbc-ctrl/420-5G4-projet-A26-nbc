@@ -321,7 +321,14 @@ Il y a un site qui a été repris plus de fois que les autres dans les réponses
 
 Par contre, l'IA a dû reprendre assez souvent le concept général des bases de données vectorielles en répondant à mes questions. La source qui correspond le mieux à toutes ces synthèses est l'article de fond de [Weaviate](https://weaviate.io/blog/what-is-a-vector-database). C'est un document de référence très complet, car il couvre en détail la majorité des principes abordés dans tous mes prompts, c'est-à-dire l'embedding, la recherche sémantique, la mesure de distance entre vecteurs, le RAG, l'indexation, les cas d'utilisation, etc.
 
--
+## Corpus des notes de cours
+
+- [**Google for Developers | Machine Learning Crash Course**](https://developers.google.com/machine-learning/crash-course/embeddings/embedding-space?hl=fr) : Bonne vulgarisation du embedding, tout en restant bien détaillée. Utilise des exemples qui seraient pertinents à reprendre dans les notes à titre d'illustrations.
+- [**Intuitive introduction to text embedding**](https://stackoverflow.blog/2023/11/09/an-intuitive-introduction-to-text-embeddings/) : Bonne vulgarisation du embedding aussi, complémente bien l'article précedent en terme de variété d'illustration pour expliquer le concept du embedding.
+- [**Pinecone — The Missing WHERE Clause in Vector Search**](https://www.pinecone.io/learn/vector-search-filtering/) : Article très complet, avec des illustrations et schémas parlants. Elle sera la source principale pour le concept de filtrage.
+- [**Unstructured | Vector Embeddings: The Key to Better Search Relevance**](https://unstructured.io/insights/vector-embeddings-the-key-to-better-search-relevance) : Article, très explicite sur la suite des étapes pour une recherche en base de données vectorielles. Elle sera utile pour clarifier l'ordre exact des processus effectués dans une base de données vectorielle.
+- [**Milvus — Understanding IVF Vector Index: How It Works and When to Choose It Over HNSW**](ttps://milvus.io/blog/understanding-ivf-vector-index-how-It-works-and-when-to-choose-it-over-hnsw.md) : Explications concrètes et illustrées de l'indexation ainsi que comparaison intéressante entre HNSW et IVF qui sera a abordé dans les notes de cours. Elle sera la source principale pour l'indexation.
+- [**Weaviate — What Is a Vector Database? Similarity Search & Semantic Search for AI**](https://weaviate.io/blog/what-is-a-vector-database) : Retenu comme guide (source pivot) pour structurer l'ensemble du cours et pour introduire le sujet puisqu'il aborde un peu tous les sujets qui seront détaillés dans les notes en rapport aux BD vectorielles.
 
 Par ailleur
 Premiers prompts et réponse avec un llm : (précisez le modèle et la version), et discussion.
