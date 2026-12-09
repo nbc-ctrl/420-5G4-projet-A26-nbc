@@ -5,26 +5,26 @@ weight = 2
 
 ## Les bases de données vectorielles
 
-### Introduction aux bases de données vectorielles 
+### Introduction aux bases de données vectorielles
 
-Les bases de données vectorielles prédatent l'éclosion en popularité de l'IA générative. Contrairement à ce que l'on pourrait penser, c'est une technologie qui n'est pas dépendante de l'IA. Cependant, l'IA rend cette technologie significativement plus efficace, ce qui explique son essor dans le domaine de la science des données depuis quelques années. Sans oublier son expansion commerciale (Pinecone, Weaviate, Qdrant, Milvus, ...). 
+Les bases de données vectorielles prédatent l'éclosion en popularité de l'IA générative. Contrairement à ce que l'on pourrait penser, c'est une technologie qui n'est pas dépendante de l'IA. Cependant, l'IA rend cette technologie significativement plus efficace, ce qui explique son essor dans le domaine de la science des données depuis quelques années. Sans oublier son expansion commerciale (Pinecone, Weaviate, Qdrant, Milvus, ...).
 
 L'on peut définir les bases de données vectorielles, en termes simplistes, comme étant un sytème de données qui stocke un ensemble de données en les représentant par des vecteurs multidimensionnels. Ces données ne sont pas obligées d'être du texte. Ces données peuvent aussi être des images, des vidéos, des audios, des documents et plus encore.
 
-En représentant les données par des vecteurs, on facilite la recherche _par similarité_ dans la base de données. C'est-à-dire que l'on peut trouver des valeurs dans notre base de données qui _ressemblent_  à notre requête sans exactement y correspondre. Comment? Eh bien, il faut comprendre que la requête est aussi transformée en vecteur. Ainsi, par des calculs de mesure de distances sur les vecteurs, l'on peut trouver les vecteurs les plus proches du vecteur de notre requête. Par conséquent, l'on trouve les données dont la _signification_ est similaire à notre requête.
+En représentant les données par des vecteurs, on facilite la recherche _par similarité_ dans la base de données. C'est-à-dire que l'on peut trouver des valeurs dans notre base de données qui _ressemblent_ à notre requête sans exactement y correspondre. Comment? Eh bien, il faut comprendre que la requête est aussi transformée en vecteur. Ainsi, par des calculs de mesure de distances sur les vecteurs, l'on peut trouver les vecteurs les plus proches du vecteur de notre requête. Par conséquent, l'on trouve les données dont la _signification_ est similaire à notre requête.
 
 #### RAPPEL : Qu'est-ce qu'un vecteur ?
 
 Pour pouvoir bien comprendre les bases de données vectorielles, il est impératif de bien saisir ce qu'est un vecteur.
 
 > [!TIP] Un vecteur
->  Grandeur orientée caractérisée par sa _**norme**_ (longueur), son _**orientation**_ (direction) ainsi que son _**sens**_ (où est la pointe de la flèche du vecteur).
+> Grandeur orientée caractérisée par sa _**norme**_ (longueur), son _**orientation**_ (direction) ainsi que son _**sens**_ (où est la pointe de la flèche du vecteur).
 
-| Vecteur 2D | Vecteur 3D
-|-----|---------------
-| ![alt text](visualiser-vecteur-2d.png "Vecteur de deux dimensions") | !["vecteur 3D"](visualiser-vecteur-3d.png "Vecteur de trois dimensions")
+| Vecteur 2D                                                          | Vecteur 3D                                                               |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| ![alt text](visualiser-vecteur-2d.png "Vecteur de deux dimensions") | !["vecteur 3D"](visualiser-vecteur-3d.png "Vecteur de trois dimensions") |
 
-Sachez bien ceci : un vecteur peut avoir **beaucoup plus** de 3 dimensions. Lorsque l'on code un vecteur, on peut le représenter par un tableau dont chaque case représente la valeur numérique de chacune des axes du vecteur. On appelle ces valeurs numériques les **composantes** du vecteur. C'est avec les composantes des vecteurs que nous représenterons les vecteurs dans le cadre de ces notes de cours.
+Sachez bien ceci : un vecteur peut avoir **beaucoup plus** de 3 dimensions. Lorsque l'on code un vecteur, on peut le représenter par un tableau dont chaque case représente la valeur numérique de chacune des dimensions du vecteur. On appelle ces valeurs numériques les **composantes** du vecteur. C'est avec les composantes des vecteurs que nous représenterons les vecteurs dans le cadre de ces notes de cours.
 
 ```python
 vecteurA = [2, 3] # [valeur axe X, valeur axe Y]
@@ -35,89 +35,88 @@ https://ena.etsmtl.ca/pluginfile.php/2003890/mod_resource/content/0/Chapitre%201
 
 #### Les définitions
 
-| Terme | Définition
-|-----|---------------
-| Embedding | Formatage de données compréhensibles à l'humain en données compréhensible pour une machine.
-| Embedding vecteur | Formatage de données compréhensibles à l'humain en vecteurs.
-| Base de données | Ensemble de données regroupées de manières organisée. On fait y fait des requêtes afin d'interragir avec elle.
-| RAG | _Retrieval augmented generation_ Récupération des données pertinentes pour ajouter du contexte à un agent IA.
-| Mesures de distances | /**/
+| Terme               | Définition                                                                                                     |
+| ------------------- | -------------------------------------------------------------------------------------------------------------- |
+| Embedding           | Formatage de données compréhensibles à l'humain en données compréhensible pour une machine.                    |
+| Embedding vecteur   | Formatage de données compréhensibles à l'humain en vecteurs.                                                   |
+| Base de données     | Ensemble de données regroupées de manières organisée. On fait y fait des requêtes afin d'interragir avec elle. |
+| RAG                 | _Retrieval augmented generation_ Récupération des données pertinentes pour ajouter du contexte à un agent IA.  |
+| Mesures de distance | En calcul vectoriel, c'est un calcul qui permet de déterminer la distance qui sépare deux vecteurs.            |
 
 ---
+
 sources chapitre 1
 https://www.forbes.com/sites/adrianbridgwater/2023/05/19/the-rise-of-vector-databases/
 https://67ailab.com/posts/vector-databases-explained-history-implementation-agentic-ai/
 https://weaviate.io/blog/what-is-a-vector-database
+
 ---
 
 ### Les bases de données traditionnelles et les bases de données vectorielles
 
 #### Quelle est la différence ?
 
-/*expliquer*/
+/_expliquer_/
 
 #### Lequel utiliser ?
 
-/*(**cas pertinents**, pourquoi utiliser l'un plutôt que l'autre, quand est-ce de l'_overkill_)*/
+/_(**cas pertinents**, pourquoi utiliser l'un plutôt que l'autre, quand est-ce de l'*overkill*)_/
 
 #### Combinaison des bases de données traditionnelles et des bases de données vectorielles
 
-/*expliquer*/
+/_expliquer_/
 
-/*conclusion, l'un n'est pas meilleur que l'autre, dépend des cas, et parfois vectoriell peut vrm être overkill*/
+/_conclusion, l'un n'est pas meilleur que l'autre, dépend des cas, et parfois vectoriell peut vrm être overkill_/
 
 ---
 
 ### Les processus impliqués dans les bases de données vectorielles
-1. /*étape 1*/
-1. /*étape 2*/
-1. /*étape 3*/
-1. /*étape 4*/
-1. /*étape 5*/
-1. /*étape 6*/
+
+1. /_étape 1_/
+1. /_étape 2_/
+1. /_étape 3_/
+1. /_étape 4_/
+1. /_étape 5_/
+1. /_étape 6_/
 
 #### La préparation des données
 
-/*expliquer*/
+/_expliquer_/
 
 #### Le _filtering_
 
-/*expliquer*/
+/_expliquer_/
 
 #### Le _embedding_
 
-/*expliquer*/
+/_expliquer_/
 
 #### Le stockage dans la base de données
 
-/*expliquer*/
+/_expliquer_/
 
 #### Les recherches dans la base de données
 
-/*Expliquer en quelques phrases comment se passe une requête : (prompt --> embedding)*/
+/_Expliquer en quelques phrases comment se passe une requête : (prompt --> embedding)_/
 
 ##### Calculs - Produit scalaire
 
-/*Formule + explication du calcul + quand utilisé*/
+/_Formule + explication du calcul + quand utilisé_/
 
 ##### Calculs - Similarité cosinus
 
-/*Formule + explication du calcul + quand utilisé*/
+/_Formule + explication du calcul + quand utilisé_/
 
 ##### Calculs - Distance euclidienne
 
-/*Formule + explication du calcul + quand utilisé*/
+/_Formule + explication du calcul + quand utilisé_/
 
 ---
 
 ### Est-il possible d'introduire des biais lors du _embedding_ ?
 
-/*expliquer*/
+/_expliquer_/
 
 ---
 
 ### Bibliographie
-
-
-
-
