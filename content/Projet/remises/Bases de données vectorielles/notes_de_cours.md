@@ -78,17 +78,29 @@ Retenez bien ceci : l'un n'est pas meilleur que l'autre. _Tout dépend des besoi
 
 #### Combinaison des bases de données traditionnelles et des bases de données vectorielles
 
-Parfois, les besoins d'utilisation demande que l'on combine les caractéristiques des bases de données traditionnelles avec les bases de données vectorielles.
+Parfois, les besoins d'utilisation demandent que l'on combine les caractéristiques des bases de données traditionnelles avec les bases de données vectorielles.
 
 Illustrons.
 
-Imaginons que vous voulez qu'une application de streaming de séries vous retourne des séries de comédies, un peu _tranche de vie_. Vous tapez donc "drôle tranche de vie" dans la barre de recherche de cette application.
-Par recherche sémantique, l'application vous retourne une panoplie de séries dans cette veine. Mais c'en est trop, vous filtrez donc les résultats pour n'afficher que les films originalement en français. L'application va donc chercher par mot-clé comme dans une base de donnée traditionnelle. Elle ne retournera que toutes les séries dont la valeur pour la colonne "langue d'origine" est "français".
-Si, pour votre filtre "français", on continuais d'utiliser la recherche sémantique, vous auriez probablement des résultats ou les films sont dans d'autres langues, mais ont peut-être lieu en France ou qui ont rapport avec la langues française. Ce n'est pas ce que vous chercher ce qui peut vous frustrer.
+Imaginons que vous voulez qu'une application de streaming de séries vous retourne des comédies, un peu _tranche de vie_. Vous tapez donc "drôle tranche de vie" dans la barre de recherche de cette application.
+Par recherche sémantique, l'application vous retourne une panoplie de séries dans cette veine. Mais c'en est trop. Vous filtrez donc les résultats pour n'afficher que les séries originalement en français. L'application va donc chercher par mot-clé comme dans une base de donnée traditionnelle. Elle ne retournera que toutes les séries dont la valeur pour la colonne « langue d'origine » est « français ».
+Si, pour votre filtre « français », on continuait d'utiliser la recherche sémantique, vous auriez probablement des résultats ou les films sont dans d'autres langues, mais ont peut-être lieu en France ou qui ont rapport avec la langue française. Ce n'est pas ce que vous cherchez, ce qui peut vous frustrer.
 
-Ainsi, lorsque l'on veut **filtrer des données selon des caractéristiques bien précis**, il est parfois nécessaire de combiner base de données traditionnelle avec base de données vectorielles. Nous élaborerons plus sur le filtrage dans quelques chapitres.
+```text
+Get {
+    Series (
+    nearText: { concepts: ["drôle tranche de vie"] }
+    )
+}
+```
 
-/_conclusion, l'un n'est pas meilleur que l'autre, dépend des cas, et parfois vectoriell peut vrm être overkill_/
+```sql
+SELECT question
+FROM series
+WHERE langue_origine = "francais"
+```
+
+Ainsi, lorsque l'on veut **filtrer des données selon des caractéristiques bien précises**, il est parfois nécessaire de combiner base de données traditionnelle et base de données vectorielles. Nous élaborerons davantage sur le filtrage dans quelques chapitres.
 
 ---
 
@@ -142,3 +154,7 @@ Ainsi, lorsque l'on veut **filtrer des données selon des caractéristiques bien
 ---
 
 ### Bibliographie
+
+```
+
+```
