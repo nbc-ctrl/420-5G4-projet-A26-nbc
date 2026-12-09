@@ -74,9 +74,19 @@ Si vous avez besoin que votre base de données vous retourne des données spéci
 
 Cependant, si vous choisissez d'utiliser une base de données vectorielle, assurez-vous que vous en avez absolument besoin, car, comme nous le verrons dans le chapitre suivant, c'est une base de données parfois plus complexe et qui demande _généralement_ plus de ressource qu'une base de données traditionnelle.
 
+Retenez bien ceci : l'un n'est pas meilleur que l'autre. _Tout dépend des besoins d'utilisation._
+
 #### Combinaison des bases de données traditionnelles et des bases de données vectorielles
 
-/_expliquer_/
+Parfois, les besoins d'utilisation demande que l'on combine les caractéristiques des bases de données traditionnelles avec les bases de données vectorielles.
+
+Illustrons.
+
+Imaginons que vous voulez qu'une application de streaming de séries vous retourne des séries de comédies, un peu _tranche de vie_. Vous tapez donc "drôle tranche de vie" dans la barre de recherche de cette application.
+Par recherche sémantique, l'application vous retourne une panoplie de séries dans cette veine. Mais c'en est trop, vous filtrez donc les résultats pour n'afficher que les films originalement en français. L'application va donc chercher par mot-clé comme dans une base de donnée traditionnelle. Elle ne retournera que toutes les séries dont la valeur pour la colonne "langue d'origine" est "français".
+Si, pour votre filtre "français", on continuais d'utiliser la recherche sémantique, vous auriez probablement des résultats ou les films sont dans d'autres langues, mais ont peut-être lieu en France ou qui ont rapport avec la langues française. Ce n'est pas ce que vous chercher ce qui peut vous frustrer.
+
+Ainsi, lorsque l'on veut **filtrer des données selon des caractéristiques bien précis**, il est parfois nécessaire de combiner base de données traditionnelle avec base de données vectorielles. Nous élaborerons plus sur le filtrage dans quelques chapitres.
 
 /_conclusion, l'un n'est pas meilleur que l'autre, dépend des cas, et parfois vectoriell peut vrm être overkill_/
 
