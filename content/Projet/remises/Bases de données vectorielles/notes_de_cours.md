@@ -60,18 +60,19 @@ Vous êtes déjà familiers avec les bases de données et vous savez déjà comm
 
 En revanche, une base de données vectorielles ne stocke typiquement pas des données structurées et ne se limite pas à stocker les données telles qu'elles ont été entrées seulement. Une base de données va aussi stocker le embedding des données entrées. Ainsi la base de données vectorielle stocke des vecteurs, et pas n'importe lesquels, mais plutôt ceux qui représentent les données qui ont été insérées dans la base de données. Mais pourquoi faire ? Pourquoi y stocker des vecteurs ? En fait, cela permet de faire des recherches par similarité, plutôt que par mot-clé.
 
+!["Types de recherche"](https://weaviate.io/assets/images/Traditional_Search_X_Vector_Search-ec0fdcddf8c7b8d155fc28abd0399a72.jpg "Recherche sémantique vs recherche traditionnelle")
+
 Prenons un exemple afin que vous puissiez faire la distinction entre la recherche par similarité et la recherche par mot clé. La recherche par similarité s'apparente aux recherches que vous faites sur _Google_. Si vous tapez « école francophone », vous n'obtiendrez pas uniquement des pages contenant exactement ces deux mots, mais aussi des résultats évoquant « lycée », « collège », « français », « établissement » ou « enseignement ». On cherche ici par sens, par similarité. Tandis qu'une recherche par mot-clé ressemble d'avantage à lorsque vous vous faites `ctrl+F` sur une page où vous tapez « école » : seuls les extraits contenant explicitement ce terme ressortiront.
 
 Maintenant, comment savoir quand utiliser la base de données vectorielle plutôt que la traditionnelle? C'est ce que nous verrons dans la prochaine section.
 
 #### Lequel utiliser ?
 
-Pour savoir quand utiliser une base de données vectorielle plutôt qu'une base de données traditionnelle, il faut tout simplement qu'est-ce que l'on veut faire avec les données qui y seront stockées.
+Pour savoir quand utiliser une base de données vectorielle plutôt qu'une base de données traditionnelle, il faut tout simplement se demander ce que l'on veut faire avec les données qui y seront stockées.
 
-Si vous avez besoin que votre base de données vous retourne des données spécifiques lorsque vous l'interrogez, comme nous l'avons vu précédemment, il n'est pas nécessaire d'envisager une base de données vectorielle. Par ailleurs, si vos données doivent être stockées selon une structure bien précise, il vaut mieux utiliser une base de données traditionnelle. Par contre, si vous avez besoin que votre base de données vous retourne des données qui sont dans la même veine que votre requête, la base de donnée vectorielle peut être pertinente dans votre cas. C'en est par exemple le cas dans les RAG.
+Si vous avez besoin que votre base de données vous retourne des données spécifiques lorsque vous l'interrogez, comme nous l'avons vu précédemment, il n'est pas nécessaire d'envisager une base de données vectorielle. Par ailleurs, si vos données doivent être stockées selon une structure bien précise, il vaut mieux utiliser une base de données traditionnelle. Par contre, **si vous avez besoin que votre base de données vous retourne des données qui sont dans la même veine que votre requête, sans y correspondre exactement**, la base de donnée vectorielle peut être pertinente dans votre cas. Surtout si vous voulez stocker un volume important de données. C'en est par exemple souvent le cas dans les systèmes RAG.
 
-Cependant, si vous choisissez d'utiliser une base de données vectorielle, assurez-vous que vous en avez absolument besoin, car, comme nous le verrons dans le chapitre suivant, c'est une base de données beaucoup plus complexe et qui demande généralement plus de ressource qu'une base de données traditionnelle.
-/_(**cas pertinents**, pourquoi utiliser l'un plutôt que l'autre, quand est-ce de l'*overkill*)_/
+Cependant, si vous choisissez d'utiliser une base de données vectorielle, assurez-vous que vous en avez absolument besoin, car, comme nous le verrons dans le chapitre suivant, c'est une base de données parfois plus complexe et qui demande _généralement_ plus de ressource qu'une base de données traditionnelle.
 
 #### Combinaison des bases de données traditionnelles et des bases de données vectorielles
 
