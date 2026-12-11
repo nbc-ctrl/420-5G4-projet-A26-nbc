@@ -3,10 +3,6 @@ title = "Atelier"
 weight = 3
 +++
 
-<div style="text-align: center; font-size: 28px; font-weight: bold;">
-  <a href="https://github.com/nbc-ctrl/activite-bd-vect.git"><i class="fa-brands fa-github"></i> Dépot Github du projet</a>
-</div>
-
 # Laboratoire de création de petite base de données vectorielle
 
 _Ce laboratoire reprend le tutoriel_ [Building a tiny vector store from scratch](https://dev.to/vivekalhat/building-a-tiny-vector-store-from-scratch-59ep) _de Vivek Alhat._
@@ -17,13 +13,20 @@ _Ce laboratoire reprend le tutoriel_ [Building a tiny vector store from scratch]
 
 Apprenez à préparer un environnement pour créer une mini base de données vectorielle pour une petit système RAG qui contiendra comme ressource un document que vous créerez.
 
+> [!TIP] **RAG** : Ça veut dire quoi déjà ?
+> _Retrieval augmented generation_ : Récupération des données pertinentes pour ajouter du contexte à un agent IA.
+
 ## Scénario
 
 Vous devrez créer une mini base de données vectorielle qui sera utilisée dans un petit système RAG que vous définirez. Ce sytème RAG n'aura comme ressource qu'un texte sur un type d'information de votre choix.
 
 ## Votre rôle
 
-Pour suivre cet atelier vous devrez coder le tout dans un fichier jupyter Notebook (vous pouvez consulter les [notes sur Jupyter Notebook](https://coursinfo.ca/420-5G4/base-de-connaissances/python/notebook/index.html)) ou tout simplement dans un fichier _.py_. Toutefois, dans les deux cas, vous devrez commenter chaque bloque de code et l'expliquer. Vous pouvez regarder le corrigé dans le répertoire github pour savoir à quoi devrait ressembler vos sorties de code, mais les explications des blocs de code doivent être dans vos mots.
+Pour suivre cet atelier vous devrez coder le tout dans un fichier jupyter Notebook (vous pouvez consulter les [notes sur Jupyter Notebook](https://coursinfo.ca/420-5G4/base-de-connaissances/python/notebook/index.html)) ou tout simplement dans un fichier `.py` que vous pousserez sur la branche main`main`. Toutefois, dans les deux cas, vous devrez commenter chaque bloque de code et l'expliquer. Vous pouvez regarder le corrigé (**qui se trouve dans la branche `corrige`**) dans le répertoire github pour savoir à quoi devrait ressembler vos sorties de code, mais les explications des blocs de code doivent être dans vos mots.
+
+<div style="text-align: center; font-size: 28px; font-weight: bold;">
+  <a href="https://github.com/nbc-ctrl/activite-bd-vect.git"><i class="fa-brands fa-github"></i> Dépot Github du projet</a>
+</div>
 
 ## Étape 1 : Préparation de vos ressources
 
@@ -61,11 +64,11 @@ Lorsqu'une équipe fait deviner, l'autre surveille, grâce à un sablier, le tem
 Un mot taboo prononcé ou une traduction compte -1 point.
 ```
 
+{{% /expand %}}
+
 ### 1.3 Enregistrez le fichier
 
 Enregistrez ce fichier de texte formatté dans un dossier à la racine de votre projet. Vous nommerez le dossier `exemple` et vous nommerez votre fichier texte sans chiffres ni caractères spéciaux.
-
-{{% /expand %}}
 
 ## Étape 2 : Préparation de votre environnement
 
@@ -302,4 +305,4 @@ Si vous avez utilisé Jupyter Notebook, dans la barre du haut cliquez :
 
 Puis enregistrez votre fichier. Et poussez vos changements
 
-Si vous avez utilisé un fichier `.py`, dans un dossier nommé `sortie` ajouté des captures d'écrans de toutes les sorties de terminal résultant de votre code.
+Si vous avez utilisé un fichier `.py`, dans un dossier nommé `sortie`, ajoutez des captures d'écrans de toutes les sorties de terminal résultant de votre code.

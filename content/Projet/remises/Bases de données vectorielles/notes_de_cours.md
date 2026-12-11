@@ -35,13 +35,13 @@ https://ena.etsmtl.ca/pluginfile.php/2003890/mod_resource/content/0/Chapitre%201
 
 #### Les définitions
 
-| Terme               | Définition                                                                                                     |
-| ------------------- | -------------------------------------------------------------------------------------------------------------- |
-| Embedding           | Formatage de données compréhensibles à l'humain en données compréhensible pour une machine.                    |
-| Embedding vecteur   | Formatage de données compréhensibles à l'humain en vecteurs.                                                   |
-| Base de données     | Ensemble de données regroupées de manières organisée. On fait y fait des requêtes afin d'interragir avec elle. |
-| RAG                 | _Retrieval augmented generation_ Récupération des données pertinentes pour ajouter du contexte à un agent IA.  |
-| Mesures de distance | En calcul vectoriel, c'est un calcul qui permet de déterminer la distance qui sépare deux vecteurs.            |
+| Terme               | Définition                                                                                                      |
+| ------------------- | --------------------------------------------------------------------------------------------------------------- |
+| Embedding           | Formatage de données compréhensibles à l'humain en données compréhensible pour une machine.                     |
+| Embedding vecteur   | Formatage de données compréhensibles à l'humain en vecteurs.                                                    |
+| Base de données     | Ensemble de données regroupées de manières organisée. On fait y fait des requêtes afin d'interragir avec elle.  |
+| RAG                 | _Retrieval augmented generation_ : Récupération des données pertinentes pour ajouter du contexte à un agent IA. |
+| Mesures de distance | En calcul vectoriel, c'est un calcul qui permet de déterminer la distance qui sépare deux vecteurs.             |
 
 ---
 
