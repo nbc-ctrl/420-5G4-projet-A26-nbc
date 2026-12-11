@@ -1,6 +1,6 @@
 +++
 title = "Notes de cours"
-weight = 2
+weight = 3
 +++
 
 ## Les bases de données vectorielles
@@ -22,7 +22,7 @@ Pour pouvoir bien comprendre les bases de données vectorielles, il est impérat
 
 | Vecteur 2D                                                          | Vecteur 3D                                                               |
 | ------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| ![alt text](visualiser-vecteur-2d.png "Vecteur de deux dimensions") | !["vecteur 3D"](visualiser-vecteur-3d.png "Vecteur de trois dimensions") |
+| !["vecteur 2D"](visualiser-vecteur-2d.png "Vecteur de deux dimensions") | !["vecteur 3D"](visualiser-vecteur-3d.png "Vecteur de trois dimensions") |
 
 Sachez bien ceci : un vecteur peut avoir **beaucoup plus** de 3 dimensions. Lorsque l'on code un vecteur, on peut le représenter par un tableau dont chaque case représente la valeur numérique de chacune des dimensions du vecteur. On appelle ces valeurs numériques les **composantes** du vecteur. C'est avec les composantes des vecteurs que nous représenterons les vecteurs dans le cadre de ces notes de cours.
 
@@ -40,7 +40,7 @@ https://ena.etsmtl.ca/pluginfile.php/2003890/mod_resource/content/0/Chapitre%201
 | Embedding           | Formatage de données compréhensibles à l'humain en données compréhensible pour une machine.                     |
 | Embedding vecteur   | Formatage de données compréhensibles à l'humain en vecteurs.                                                    |
 | Base de données     | Ensemble de données regroupées de manières organisée. On fait y fait des requêtes afin d'interragir avec elle.  |
-| RAG                 | _Retrieval augmented generation_ : Récupération des données pertinentes pour ajouter du contexte à un agent IA. |
+| RAG agentique                | _Retrieval augmented generation_ : Récupération des données pertinentes pour ajouter du contexte à un agent IA. |
 | Mesures de distance | En calcul vectoriel, c'est un calcul qui permet de déterminer la distance qui sépare deux vecteurs.             |
 
 ---
@@ -62,7 +62,7 @@ En revanche, une base de données vectorielles ne stocke typiquement pas des don
 
 !["Types de recherche"](https://weaviate.io/assets/images/Traditional_Search_X_Vector_Search-ec0fdcddf8c7b8d155fc28abd0399a72.jpg "Recherche sémantique vs recherche traditionnelle")
 
-Prenons un exemple afin que vous puissiez faire la distinction entre la recherche par similarité et la recherche par mot clé. La recherche par similarité s'apparente aux recherches que vous faites sur _Google_. Si vous tapez « école francophone », vous n'obtiendrez pas uniquement des pages contenant exactement ces deux mots, mais aussi des résultats évoquant « lycée », « collège », « français », « établissement » ou « enseignement ». On cherche ici par sens, par similarité. Tandis qu'une recherche par mot-clé ressemble d'avantage à lorsque vous vous faites `ctrl+F` sur une page où vous tapez « école » : seuls les extraits contenant explicitement ce terme ressortiront.
+Prenons un exemple afin que vous puissiez faire la distinction entre la recherche par similarité et la recherche par mot clé. La recherche par similarité s'apparente aux recherches que vous faites sur _Google_. Si vous tapez « école francophone », vous n'obtiendrez pas uniquement des pages contenant exactement ces deux mots, mais aussi des résultats évoquant « lycée », « collège », « français », « établissement » ou « enseignement ». On cherche ici par sens, par similarité. Tandis qu'une recherche par mot-clé ressemble d'avantage à lorsque vous vous faites `ctrl+F` sur une page où vous tapez « école » : seuls les extraits contenant explicitement ce mot ressortiront.
 
 Maintenant, comment savoir quand utiliser la base de données vectorielle plutôt que la traditionnelle? C'est ce que nous verrons dans la prochaine section.
 
@@ -70,7 +70,7 @@ Maintenant, comment savoir quand utiliser la base de données vectorielle plutô
 
 Pour savoir quand utiliser une base de données vectorielle plutôt qu'une base de données traditionnelle, il faut tout simplement se demander ce que l'on veut faire avec les données qui y seront stockées.
 
-Si vous avez besoin que votre base de données vous retourne des données spécifiques lorsque vous l'interrogez, comme nous l'avons vu précédemment, il n'est pas nécessaire d'envisager une base de données vectorielle. Par ailleurs, si vos données doivent être stockées selon une structure bien précise, il vaut mieux utiliser une base de données traditionnelle. Par contre, **si vous avez besoin que votre base de données vous retourne des données qui sont dans la même veine que votre requête, sans y correspondre exactement**, la base de donnée vectorielle peut être pertinente dans votre cas. Surtout si vous voulez stocker un volume important de données. C'en est par exemple souvent le cas dans les systèmes RAG.
+Si vous avez besoin que votre base de données vous retourne des données spécifiques lorsque vous l'interrogez, comme nous l'avons vu précédemment, il n'est pas nécessaire d'envisager une base de données vectorielle. Par ailleurs, si vos données doivent être stockées selon une structure bien précise, il vaut mieux utiliser une base de données traditionnelle. Par contre, **si vous avez besoin que votre base de données vous retourne des données qui sont dans la même veine que votre requête, sans y correspondre exactement**, la base de donnée vectorielle peut être pertinente dans votre cas. _Surtout si vous voulez stocker un volume important de données_. C'en est par exemple souvent le cas dans les systèmes RAG.
 
 Cependant, si vous choisissez d'utiliser une base de données vectorielle, assurez-vous que vous en avez absolument besoin, car, comme nous le verrons dans le chapitre suivant, c'est une base de données parfois plus complexe et qui demande _généralement_ plus de ressource qu'une base de données traditionnelle.
 
