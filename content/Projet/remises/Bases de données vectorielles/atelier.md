@@ -23,7 +23,7 @@ Vous devrez créer une mini base de données vectorielle qui sera utilisée dans
 
 ## Votre rôle
 
-Pour suivre cet atelier vous devrez coder le tout dans un fichier jupyter Notebook (vous pouvez consulter les [notes sur Jupyter Notebook](https://coursinfo.ca/420-5G4/base-de-connaissances/python/notebook/index.html)). Commentez chaque bloque de code et expliquez-le. Vous pouvez regarder le corrigé dans le répertoire github pour savoir à quoi devrait ressembler vos sorties de code, mais les explications des blocs de code doivent être dans vos mots.
+Pour suivre cet atelier vous devrez coder le tout dans un fichier jupyter Notebook (vous pouvez consulter les [notes sur Jupyter Notebook](https://coursinfo.ca/420-5G4/base-de-connaissances/python/notebook/index.html)) ou tout simplement dans un fichier _.py_. Toutefois, dans les deux cas, vous devrez commenter chaque bloque de code et l'expliquer. Vous pouvez regarder le corrigé dans le répertoire github pour savoir à quoi devrait ressembler vos sorties de code, mais les explications des blocs de code doivent être dans vos mots.
 
 ## Étape 1 : Préparation de votre environnement
 
@@ -109,4 +109,42 @@ def cosine_similarity(entrepot_embeddings, requete_embedding, top_k):
   top_k_indices = sim[::-1][:top_k]
 
   return top_k_indices
+```
+
+## Étape 3 : Création de la classe `EntrepotVecteurs`
+
+La classe `EntrepotVecteurs` comprendra un attribut `entrepot` où sera stocké un tableau NumPy de vecteurs, ainsi qu'un attribut embeddeur qui contiendra le modèle d'embedding chargé de transformer les données en vecteurs. **Il est impératif de stocker le modèle d'embedding dans la classe, car nous devrons utiliser le même modèle à la fois pour les données et pour les requêtes afin qu'elles se trouvent dans le même espace vectoriel, ce qui est absolument nécessaire pour préserver la cohérence de la recherche sémantique.**
+
+### 3.1 Créez le constructeur de votre classe
+
+```python
+class EntrepotVecteurs:
+  def __init__(self, embeddeur) -> None:
+    self.entrepot : np.ndarray = None
+    self.embeddeur: SentenceTransformer = embeddeur
+```
+
+### 3.2 Créez la méthode d'ingestion-à-embedding dans votre classe
+
+**Dans le même bloc de code où vous avez créé votre classe, et au même niveau que votre constructeur,** créez la méthode qui va ingérer des documents puis les placer dans un tableau numPy et qui va ensuite passer ce tableau à l'embeddeur pour qu'il les transforme en vecteurs et les déposer dans l'entrepôt de vecteurs de votre classe.
+
+```python
+def ingerer_docs_pour_embedding(self, docs):
+  self.docs = np.array(docs)
+  self.entrepot = self.embeddeur.encode(self.docs)
+  return f"{len(docs)} documents ingérés par l'embeddeur"
+```
+
+### 3.3 Créez la fonction de recherche sémantique
+
+**Dans le même bloc de code où vous avez créé votre classe, et au même niveau que votre constructeur,** créez la fonction qui s'occupera d'encoder un requête **avec le _même_ modèle d'embedding** utilisé pour transformer nos données en vecteur.
+
+```python
+def recherche_semantique(self, requete, top_k=3):
+  matches = list()
+  r_embedding = self.embeddeur.encode(requete)
+  top_k_indices = cosine_similarity(self.entrepot, r_embedding, top_k)
+  for i in top_k_indices:
+    matches.append(self.docs[i])
+  return matches
 ```
