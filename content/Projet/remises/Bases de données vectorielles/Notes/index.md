@@ -74,7 +74,8 @@ Si vous avez besoin que votre base de données vous retourne des données spéci
 
 Cependant, si vous choisissez d'utiliser une base de données vectorielle, assurez-vous que vous en avez absolument besoin, car, comme nous le verrons dans le chapitre suivant, c'est une base de données parfois plus complexe et qui demande _généralement_ plus de ressource qu'une base de données traditionnelle.
 
-Retenez bien ceci : l'un n'est pas meilleur que l'autre. _Tout dépend des besoins d'utilisation._
+>[!IMPORTANT]
+>Retenez bien ceci : l'un n'est pas meilleur que l'autre. _Tout dépend des besoins d'utilisation._
 
 #### Combinaison des bases de données traditionnelles et des bases de données vectorielles
 
@@ -106,16 +107,21 @@ Ainsi, lorsque l'on veut **filtrer des données selon des caractéristiques bien
 
 ### Les processus impliqués dans les bases de données vectorielles
 
-1. /_étape 1_/
-1. /_étape 2_/
-1. /_étape 3_/
-1. /_étape 4_/
-1. /_étape 5_/
-1. /_étape 6_/
+Nous verrons à présent quels sont les processus impliqués dans les bases de données vectorielles. Voici les étapes que nous verrons en détails :
+
+>1. La préparation des données
+>1. Le filtering
+>1. Le embedding
+>1. Le stockage dans la base de données
+>1. La recherche
+
+À travers l'explication de toutes ces étapes, nous itiliseront un type de données pour illustrer le tout : _Les couleurs_.
 
 #### La préparation des données
 
-/_expliquer_/
+Pour faire une base de données vectorielles, il nous faut, de toute évidence, des données. Cependant, ces données ne peuvent pas être entrées n'importe comment. Il faut les préparer. Voyons comment.
+
+
 
 #### Le _filtering_
 

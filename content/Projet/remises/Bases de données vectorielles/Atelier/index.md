@@ -129,9 +129,14 @@ pip freeze > requirements.txt
 
 (Que vous pourrez utiliser pour réinstaller les dépendances sur une autre machine avec la commande suivante : `pip install -r requirements.txt`)
 
-Ensuite, lorsque vous allez rouler votre premier bloc de code de python, vous serez sollicités à sélectionner un environnement oèu rouler python. Sélectionnez _Python Environments..._.
+### Kernel et environnement python
 
-##
+Ensuite, lorsque vous allez rouler votre premier bloc de code de python, vous serez sollicités à sélectionner un environnement oèu rouler python. Sélectionnez _Python Environments..._ et ensuite l'environnement recommandé (avec une ★).
+
+| !["Kernel"](select-kernel.png "Select kernel") | !["Python environment"](select-pyenv.png "Select python environment") |
+| ------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Sélectionnez le kernel | Sélectionnez un environnement python |
+
 
 ## Étape 3 : Préparez le nécessaire pour votre classe `EntrepotVecteurs`
 
@@ -300,6 +305,11 @@ while True:
 ### 5.6 Observez
 
 Entrez votre requête et observez le résultat affiché. Qu'observez-vous ? Les données retournées correspondent-elles à votre requête ? L'ordre des données retournées est-elle logique ? Auriez-vous pu mieux diviser les informations dans votre fichier de texte ?
+
+>[!TIP]
+> Pour voir les résultats de votre requête en détails, cliquez « scrollable element »
+>
+> !["Scroll"](voir-details.png "Vecteur de deux dimensions")
 
 ## Étape 6 : Remise
 
