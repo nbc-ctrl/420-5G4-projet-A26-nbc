@@ -1,9 +1,7 @@
 +++
-title = "Atelier"
+title = "Atelier : Laboratoire de création de petite base de données vectorielle"
 weight = 3
 +++
-
-# Laboratoire de création de petite base de données vectorielle
 
 _Ce laboratoire reprend le tutoriel_ [Building a tiny vector store from scratch](https://dev.to/vivekalhat/building-a-tiny-vector-store-from-scratch-59ep) _de Vivek Alhat._
 
