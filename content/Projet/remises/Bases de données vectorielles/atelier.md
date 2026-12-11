@@ -22,6 +22,8 @@ Vous devrez créer une mini base de données vectorielle qui sera utilisée dans
 
 Pour suivre cet atelier vous devrez coder le tout dans un fichier jupyter Notebook (vous pouvez consulter les [notes sur Jupyter Notebook](https://coursinfo.ca/420-5G4/base-de-connaissances/python/notebook/index.html)) ou tout simplement dans un fichier `.py` que vous pousserez sur la branche main`main`. Toutefois, dans les deux cas, vous devrez commenter chaque bloque de code et l'expliquer. Vous pouvez regarder le corrigé (**qui se trouve dans la branche `corrige`**) dans le répertoire github pour savoir à quoi devrait ressembler vos sorties de code, mais les explications des blocs de code doivent être dans vos mots.
 
+Vous allez faire un fork du projet.
+
 <div style="text-align: center; font-size: 28px; font-weight: bold;">
   <a href="https://github.com/nbc-ctrl/activite-bd-vect.git"><i class="fa-brands fa-github"></i> Dépot Github du projet</a>
 </div>
@@ -301,6 +303,6 @@ Si vous avez utilisé Jupyter Notebook, dans la barre du haut cliquez :
 1. `↺ Restart`
 1. `▷ Run All`
 
-Puis enregistrez votre fichier. Et poussez vos changements
+Puis enregistrez votre fichier. Et poussez vos changements. Faites un pull request pour remettre le tout.
 
 Si vous avez utilisé un fichier `.py`, dans un dossier nommé `sortie`, ajoutez des captures d'écrans de toutes les sorties de terminal résultant de votre code.
