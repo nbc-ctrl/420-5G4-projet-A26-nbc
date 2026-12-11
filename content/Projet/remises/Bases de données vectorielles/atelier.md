@@ -291,3 +291,15 @@ while True:
 ### 5.6 Observez
 
 Entrez votre requête et observez le résultat affiché. Qu'observez-vous ? Les données retournées correspondent-elles à votre requête ? L'ordre des données retournées est-elle logique ? Auriez-vous pu mieux diviser les informations dans votre fichier de texte ?
+
+## Étape 6 : Remise
+
+Si vous avez utilisé Jupyter Notebook, dans la barre du haut cliquez :
+
+1. `Clear all Outputs`
+1. `↺ Restart`
+1. `▷ Run All`
+
+Puis enregistrez votre fichier. Et poussez vos changements
+
+Si vous avez utilisé un fichier `.py`, dans un dossier nommé `sortie` ajouté des captures d'écrans de toutes les sorties de terminal résultant de votre code.
