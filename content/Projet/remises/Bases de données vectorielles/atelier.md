@@ -21,6 +21,10 @@ Apprenez à préparer un environnement pour créer une mini base de données vec
 
 Vous devrez créer une mini base de données vectorielle qui sera utilisée dans un petit système RAG que vous définirez. Ce sytème RAG n'aura comme ressource qu'un texte sur un type d'information de votre choix.
 
+## Votre rôle
+
+Pour suivre cet atelier vous devrez coder le tout dans un fichier jupyter Notebook (vous pouvez consulter les [notes sur Jupyter Notebook](https://coursinfo.ca/420-5G4/base-de-connaissances/python/notebook/index.html)). Commentez chaque bloque de code et expliquez-le. Vous pouvez regarder le corrigé dans le répertoire github pour savoir à quoi devrait ressembler vos sorties de code, mais les explications des blocs de code doivent être dans vos mots.
+
 ## Étape 1 : Préparation de votre environnement
 
 ### 1.1 Créez votre environnement `venv`
@@ -77,3 +81,32 @@ pip freeze > requirements.txt
 (Que vous pourrez utiliser pour réinstaller les dépendances sur une autre machine avec la commande suivante : `pip install -r requirements.txt`)
 
 Ensuite, lorsque vous allez rouler votre premier bloc de code de python, vous serez sollicités à sélectionner un environnement oèu rouler python. Sélectionnez _Python Environments..._.
+
+## Étape 2 : Préparez le nécessaire pour votre classe `EntrepotVecteurs`
+
+### 2.1 Ajoutez vos _imports_
+
+Nous aurons besoin de la bibliothèque `numpy` pour nos calculs mathématiques et de `sentence_transformers` pour l'embedding.
+
+```python
+import numpy as np
+from sentence_transformers import SentenceTransformer
+```
+
+### 2.2 Créez la fonction de mesure de distances entre vecteurs
+
+Nous utiliserons cette fonction pour calculer la similarité entre notre vecteur de requête et nos données transformées en vecteur. Nous utiliserons la formule de similarité cosinus : `cos(θ) = (A · B) / (||A|| * ||B||)`. On retourne un nombre fini de vecteur qui est précisé par la valeur qui sera attribuée au paramètre `top_k`.
+
+```python
+def cosine_similarity(entrepot_embeddings, requete_embedding, top_k):
+  dot_product = np.dot(entrepot_embeddings, requete_embedding)
+  magnitude_a = np.linalg.norm(entrepot_embeddings, axis=1)
+  magnitude_b = np.linalg.norm(requete_embedding)
+
+  similarity = dot_product / (magnitude_a * magnitude_b)
+
+  sim = np.argsort(similarity)
+  top_k_indices = sim[::-1][:top_k]
+
+  return top_k_indices
+```
