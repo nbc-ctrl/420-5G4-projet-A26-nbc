@@ -195,16 +195,99 @@ def recherche_semantique(self, requete, top_k=3):
 
 Vous allez implémenter un système RAG avec la classe que vous avez créée (`EntrepotVecteurs`) ainsi que ses fonctions.
 
-### 5.1
-
-### 5.2 Ajoutez vos imports et filtrez les avertissements
+### 5.1 Ajoutez vos imports et filtrez les avertissements
 
 ```python
-def recherche_semantique(self, requete, top_k=3):
-  matches = list()
-  r_embedding = self.embeddeur.encode(requete)
-  top_k_indices = cosine_similarity(self.entrepot, r_embedding, top_k)
-  for i in top_k_indices:
-    matches.append(self.docs[i])
-  return matches
+import os
+import sys
+import warnings
+import ollama
+warnings.filterwarnings("ignore")
 ```
+
+### 5.3 Créez votre instance d'entrepôt de vecteurs
+
+Vous allez d'abord devoir créer votre instance de modèle d'embedding. Vous utiliserez le modèle pré-entrainé `all-MiniLM-L6-v2`.
+
+```python
+embeddeur = SentenceTransformer("all-MiniLM-L6-v2")
+entrepot = EntrepotVecteurs(embeddeur)
+```
+
+### 5.4 Créez une méthode de génération de réponse
+
+Avant d'utiliser votre instance, créez une fonction qui vous permettra de générer les réponses à vos requêtes. Utilisez le modèle llama que vous avez installé à l'étape 2.2.
+
+```python
+def generer_reponse(prompt):
+  reponse = ollama.chat(
+    model="llama3.2:3b",
+    options={"temperature": 0.7},
+    messages=[
+      {
+        "role": "user",
+        "content": prompt,
+      },
+    ],
+  )
+  return reponse["message"]["content"]
+```
+
+### 5.5 Utilisez votre instance
+
+Vous allez à présent ingérer le document texte d'information que vous aviez créé. Il devrait se trouver sous le répertoire `exemple` de votre projet.
+
+Ensuite nous précisez à notre modèle llama comment répondre aux prompt entrés par l'utilisateur.
+
+Vous allez solliciter par terminal l'insertion d'une requête que vous enregistrerez dans une variable. Puis, par recherche sémantique, cherchez dans l'entrepôt les données semblables à la requête entrée et stockez les données trouvées dans un tableau. Imprimez à l'écran ces données trouvées.
+
+```python
+with open("exemple/taboo.txt", encoding="utf-8") as f:
+  content = f.read()
+  # ingesting the data into vector store
+  ingere = entrepot.ingerer_docs_pour_embedding(docs=content.split("\n\n"))
+  print(ingere)
+
+# system prompt
+PROMPT = """
+  User has asked you following question and you need to answer it based on the below provided context.
+If you don't find any answer in the given context then just say 'I don't have answer for that'.
+In the final answer, do not add "according to the context or as per the context".
+You can be creative while using the context to generate the final answer. DO NOT just share the context as it is.
+
+  CONTEXT: {0}
+  QUESTION: {1}
+
+  ANSWER HERE:
+"""
+
+while True:
+  requete = input("\nAsk anything: ")
+  if len(requete) == 0:
+    print("Posez une question pour continuer...")
+    quit()
+
+  if requete == "/bye":
+    quit()
+
+  # recherche de correspondances à la requête dans l'entrepôt de vecteurs
+  similarites = entrepot.recherche_semantique(requete, top_k=5)
+  print(f"requete: « {requete} », top {len(similarites)} des correspondances trouvées :\n")
+
+  print("-" * 7, "Début des documents correspondants", "-" * 7, "\n")
+
+  for i in range(len(similarites)):
+    print(f"{i+1}- {similarites[i]}\n")
+
+  print("-" * 7, "Fin des documents correspondants", "-" * 7)
+
+  contexte = ",".join(similarites)
+  reponse = generer_reponse(prompt=PROMPT.format(contexte, requete))
+  print("\n\nQuestion: {0}\nAnswer: {1}".format(requete, reponse))
+
+  continue
+```
+
+### 5.6 Observez
+
+Entrez votre requête et observez le résultat affiché. Qu'observez-vous ? Les données retournées correspondent-elles à votre requête ? L'ordre des données retournées est-elle logique ? Auriez-vous pu mieux diviser les informations dans votre fichier de texte ?
