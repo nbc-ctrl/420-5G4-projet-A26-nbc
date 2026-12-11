@@ -6,10 +6,10 @@ weight = 1
 +++
 
 > [!info]
-> Explications complètes des **bases de données vectorielles** pour des étudiants en informatique (420.B0) à l'aide de notes de cours. La mise en pratique des informations acquises est effectuées à l'aide d'un laboratoire de style « _tutoriel_ ». 
->
-> Le tout a été créé par **Norah-Billie Castor** dans le cadre du cours de technologies émergentes (420-5G4-A26).
+> Projet complété par **Norah-Billie Cator** dans le cadre du cours de technologies émergentes (420-5G4-A26).
 
-## Les bases de données vectorielles
+## Présentation du projet
 
-Par Norah-Billie Castor.
+Explications complètes des **bases de données vectorielles** pour des étudiants en informatique (420.B0) à l'aide de notes de cours. La mise en pratique des informations acquises est effectuées à l'aide d'un laboratoire de style « _tutoriel_ ». 
+
+La préparation des ateliers et notes de cours a été documentée dans un veille technologie.

@@ -121,7 +121,43 @@ Nous verrons à présent quels sont les processus impliqués dans les bases de d
 
 Pour faire une base de données vectorielles, il nous faut, de toute évidence, des données. Cependant, ces données ne peuvent pas être entrées n'importe comment. Il faut les préparer. Voyons comment.
 
+Nous devrons convertir nos documents de données en _chunk_. 
 
+> [!TIP] **_Chunk_**
+> Petite unité de donnée à _embedder_. C'est un **morceau** de nos documents découpés.
+
+À titre illustratif, notre document serait un simple nuancier de couleur. Il contiendrait les couleurs suivantes (liste de couleur générée par l'IA) :
+
+`Rouge (#FF0000), Orange (#FFA500), Jaune (#FFFF00), Vert (#008000), Bleu (#0000FF), Turquoise (#40E0D0), Violet (#800080), Rose (#FFC0CB), Marron / Brun (#8B4513), Blanc (#FFFFFF), Gris (#808080), Noir (#000000), Beige (#F5F5DC), Bleu marine (#000080), Bordeaux (#800020), Doré (#FFD700)`
+
+Si nous passons cette liste de couleurs telle quelle à notre embeddeur, nous n'aurons qu'un seul vecteur représentatif de toutes ces données. Ainsi, notre base de données n'aurait qu'un seul vecteur soit un seul vecteur à comparer à notre vecteur de requête. Ceci rendrait notre base de données inutile. Il nous faut donc diviser notre nuancier en _chunks_.
+
+Nous pouvons diviser notre nuancier selon leur température : soit chaud, froid et neutre. Ainsi trois chunks à embedder. On aurait alors 3 vecteurs.
+
+| Couleurs chaudes | Couleurs neutres | Couleurs froides |
+| ---------------- | ---------------- | ---------------- |
+| `Rouge (#FF0000), Orange (#FFA500), Jaune (#FFFF00), Rose (#FFC0CB), Marron / Brun (#8B4513), Bordeaux (#800020), Doré (#FFD700)` | `Vert (#008000), Bleu (#0000FF), Turquoise (#40E0D0), Violet (#800080), Bleu marine (#000080)` | `Vert (#008000), Bleu (#0000FF), Turquoise (#40E0D0), Violet (#800080), Bleu marine (#000080)` |
+
+Cela ne nous donnera pas de résultats très précis lorsque nous ferons des requêtes auprès de notre base de données. Si l'on décide de recherche `magenta`, notre base de données ne pourra nous retourner rien de plus précis que la liste de couleurs dans les couleurs chaudes. Voilà pourquoi il est mieux de diviser les documents en les _chunks_ les plus petits possibles. Il faut se demander 
+
+> Quelle est la plus petite fraction de mon document que je peux créer **sans perdre le sens de l’information** ?
+
+Dans notre cas, chaque couleur de notre nuancier représenterait un _chunk._
+
+Lorsqu'il s'agit de textes complets, tels que des textes de littérature, le découpage de document n'est pas toujours aussi évident. Toutefois, l'objectif reste le même : diviser le document en petites fractions individuellement compréhensibles. Pour y arriver l'on peut définir un nombre de caractère de notre document par chunk. Cependant, avec cette approche, il faut spécifier le nombre de caractères qui devront se chevaucher entre _chunks_. Pourquoi? Pour éviter le plus possible des morceaux de documents qui sont coupés trop tôt, _qui n'ont plus de sens_. 
+
+{{% expand title=">[!TIP] Je n'ai pas compris le principe de chevauchement" %}}
+
+Illustration de découpage avec et sans chevauchement (découpage effectué par un IA selon le nombre caractères que j'ai défini) :
+
+| Sans chevauchement (60 `char` par _chunk_) | Avec chevauchement (60 `char` par _chunk_, chevauchement de 10 `char`) | 
+| ---------------- | ---------------- |
+| **chunk1 :** `Les synthèses offertes par l'agent à chacun de mes prompts m` -- **chunk2 :** `pts m'ont permis d'avoir rapidement une idée de base sur les` -- **chunk3 :** `r les concepts derrière les bases de données vectorielles. C` -- **chunk4 :** `es. Cela m'a permis de ne pas perdre le fil de mes pensées p` -- **chunk5 :** `ées par rapport aux questionnements supplémentaires que j'au` -- **chunk6 :** ` j'aurais pu avoir sur le sujet.`| **chunk1 :** `Les synthèses offertes par l'agent à chacun de mes prompts m` -- **chunk2 :** ` prompts m'ont permis d'avoir rapidement une idée de base su` -- **chunk3 :** `de base sur les concepts derrière les bases de données vecto` -- **chunk4 :** `nées vectorielles. Cela m'a permis de ne pas perdre le fil d` -- **chunk5 :** `e le fil de mes pensées par rapport aux questionnements supp` -- **chunk6 :** `ments supplémentaires que j'aurais pu avoir sur le sujet.` |
+
+{{% /expand %}}
+
+https://unstructured.io/insights/vector-embeddings-the-key-to-better-search-relevance
+https://unstructured.io/blog/chunking-for-rag-best-practices
 
 #### Le _filtering_
 
